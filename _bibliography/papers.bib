@@ -1,0 +1,367 @@
+---
+---
+
+% Source of truth: the publication list on the previous homepage (publications.html, commit 5bf5ae1).
+% Custom fields used by _layouts/bib.html:
+%   abbr       short venue tag shown in the blue pill (year is appended automatically)
+%   students   comma-separated full names of students (rendered underlined)
+%   topic      one of: Controlling Memorization | Managing Memorization | Evaluating Memorization
+%   selected   true = listed on the homepage (Selected Publications)
+%   manuscript true = listed under Preprints on /publications/
+%   venue_note extra venue text (e.g. short version at another venue)
+%   note       red highlight tag (e.g. Oral)
+% Meng Ding is bolded automatically; "*" after a last name marks equal contribution.
+
+% ----------------------------------------------------------------------------
+% Preprints
+% ----------------------------------------------------------------------------
+
+@unpublished{ding2026inrun,
+  author     = {Meng Ding* and Zeqing Zhang* and Di Wang and Lijie Hu},
+  title      = {In-Run Data Shapley for Adam Optimizer},
+  year       = {2026},
+  arxiv      = {2602.00329},
+  manuscript = {true},
+  students   = {Zeqing Zhang},
+  topic      = {Evaluating Memorization},
+}
+
+@unpublished{zhang2026dpmemorization,
+  author     = {Jiaming Zhang* and Huanyi Xie* and Meng Ding and Shaopeng Fu and Jinyan Liu and Di Wang},
+  title      = {Understanding the Impact of Differentially Private Training on Memorization of Long-Tailed Data},
+  year       = {2026},
+  abbr       = {DATA-FM @ ICLR},
+  howpublished = {ICLR 2026 DATA-FM Workshop},
+  arxiv      = {2602.03872},
+  manuscript = {true},
+  students   = {Jiaming Zhang, Huanyi Xie},
+  topic      = {Controlling Memorization},
+}
+
+@unpublished{zhang2026topology,
+  author     = {Zeqing Zhang and Meng Ding and Bowei He and Youming Tao and Di Wang and Lijie Hu},
+  title      = {Topology-Aware In-Run Data Shapley for Decentralized Learning},
+  year       = {2026},
+  manuscript = {true},
+  students   = {Zeqing Zhang},
+  topic      = {Evaluating Memorization},
+}
+
+@unpublished{he2026structured,
+  author     = {Bowei He and Weixu Zhang and Meng Ding and Xunzhuo Liu and Huamin Chen and Xue Liu},
+  title      = {Structured Turn Memory: Slot-Aware Storage, Compression, and Retrieval for Long-Horizon Agent},
+  year       = {2026},
+  manuscript = {true},
+  topic      = {Managing Memorization},
+}
+
+@unpublished{zhang2026nada,
+  author     = {Yingqi Zhang and Bowei He and Yankai Chen and Xue Liu and Meng Ding},
+  title      = {NADA: Nonlinear Aggregation of Data Attribution Components},
+  year       = {2026},
+  manuscript = {true},
+  students   = {Yingqi Zhang},
+  topic      = {Evaluating Memorization},
+}
+
+@unpublished{li2026notall,
+  author     = {Jie Li and Youming Tao and Bowei He and Meng Ding},
+  title      = {Not All Change Is Damage: Update-Matched Unlearning for Large Language Models},
+  year       = {2026},
+  arxiv      = {2610.21230},
+  manuscript = {true},
+  students   = {Jie Li},
+  topic      = {Controlling Memorization},
+}
+
+@unpublished{xu2026dpdro,
+  author     = {Difei Xu and Meng Ding and Zebin Ma and Huanyi Xie and Aicha Slaitane and Youming Tao and Di Wang},
+  title      = {Differentially Private Non-convex Distributionally Robust Optimization},
+  year       = {2026},
+  arxiv      = {2602.16155},
+  manuscript = {true},
+  topic      = {Controlling Memorization},
+}
+
+@unpublished{fu2026counterfactual,
+  author     = {Shaopeng Fu and Meng Ding and Xinchen Li and Shu Yang and Cheng-Long Wang and Di Wang},
+  title      = {Counterfactual and Verbatim Memorization Disagree: From In-context Learning Theory to LLM Data Selection},
+  year       = {2026},
+  manuscript = {true},
+  topic      = {Evaluating Memorization},
+}
+
+@unpublished{zhang2026shuffled,
+  author     = {Yan Zhang and Jiong Tuo and Meng Ding and Yuheng Ma and Di Wang},
+  title      = {On the Limits of Sparse Linear Model with Shuffled Differential Privacy},
+  year       = {2026},
+  arxiv      = {2610.32822},
+  manuscript = {true},
+  topic      = {Controlling Memorization},
+}
+
+@unpublished{ding2026clip,
+  author     = {Meng Ding* and Huanyi Xie* and Xutao Mao and Lijie Hu and Di Wang},
+  title      = {Efficient CLIP Scaling with Zero-shot Hyperparameter Transfer},
+  year       = {2026},
+  manuscript = {true},
+  students   = {Huanyi Xie, Xutao Mao},
+  topic      = {Managing Memorization},
+}
+
+% ----------------------------------------------------------------------------
+% Published (all of these were under "Selected Papers" on the previous site)
+% ----------------------------------------------------------------------------
+
+@inproceedings{du2027crossepisode,
+  author     = {Gaoyuan Du and Bowei He and Haolun Wu and Rui Zhu and Xueping Li and Meng Ding},
+  title      = {What Did the Agent Learn From? Cross-Episode Memory Attribution for Self-Improving Agents},
+  booktitle  = {International Conference on Learning Representations},
+  year       = {2027},
+  abbr       = {ICLR},
+  selected   = {true},
+  students   = {Gaoyuan Du},
+  topic      = {Evaluating Memorization},
+}
+
+@inproceedings{li2027decentralized,
+  author     = {Guangyu Li and Meng Ding* and Youming Tao and Shaopeng Fu and Yi Chen and Di Wang},
+  title      = {How Communication Shapes Convergence and Generalization in Decentralized Training: A Feature Learning Perspective},
+  booktitle  = {International Conference on Learning Representations},
+  year       = {2027},
+  abbr       = {ICLR},
+  selected   = {true},
+  students   = {Guangyu Li},
+  topic      = {Managing Memorization},
+}
+
+@inproceedings{yang2027memjoin,
+  author     = {Qishun Yang and Shu Yang and Difei Xu and Di Wang and Meng Ding},
+  title      = {Can Agents Keep Secrets They Were Never Told? Benchmarking Latent Privacy Risks Across Sessions with MemJoin},
+  booktitle  = {International Conference on Learning Representations},
+  year       = {2027},
+  abbr       = {ICLR},
+  arxiv      = {2610.24359},
+  selected   = {true},
+  students   = {Qishun Yang},
+  topic      = {Controlling Memorization},
+}
+
+@inproceedings{he2026mosaic,
+  author     = {Bowei He and Meng Ding and Weixu Zhang and Xunzhuo Liu and Huamin Chen and Xue Liu},
+  title      = {MOSAIC: Scaling Long-Horizon Language Agents via Multi-Scale Adaptive Inference Control},
+  booktitle  = {The Conference on Neural Information Processing Systems},
+  year       = {2026},
+  abbr       = {NeurIPS},
+  selected   = {true},
+  topic      = {Managing Memorization},
+}
+
+@inproceedings{ding2026dpreward,
+  author     = {Meng Ding and Mingxi Lei and Jie Zhang and Jinyan Liu and Di Wang},
+  title      = {Differentially Private Sparse Reward Estimation with Preference Feedback},
+  booktitle  = {The Conference on Neural Information Processing Systems},
+  year       = {2026},
+  abbr       = {NeurIPS},
+  venue_note = {Short version accepted to TPDP 2026},
+  selected   = {true},
+  topic      = {Controlling Memorization},
+}
+
+@inproceedings{dong2026crosslingual,
+  author     = {Wenshuo Dong and Qingsong Yang and Shu Yang and Lijie Hu and Meng Ding and Wanyu Lin and Tianhang Zheng and Di Wang},
+  title      = {Understanding and Mitigating Cross-lingual Privacy Leakage via Language-specific and Universal Privacy Neurons},
+  booktitle  = {Conference on Empirical Methods in Natural Language Processing (Main Conference)},
+  year       = {2026},
+  abbr       = {EMNLP},
+  arxiv      = {2506.00759},
+  selected   = {true},
+  topic      = {Controlling Memorization},
+}
+
+@inproceedings{he2026scaffold,
+  author     = {Bowei He and Xiaokun Zhang and Meng Ding and Xue Liu},
+  title      = {SCAFFOLD: Self-Improving Web Agents via Recursive Parametric Skill Abstraction},
+  booktitle  = {Findings of the Conference on Empirical Methods in Natural Language Processing},
+  year       = {2026},
+  abbr       = {EMNLP},
+  selected   = {true},
+  topic      = {Managing Memorization},
+}
+
+@inproceedings{zhang2026benign,
+  author     = {Jiaming Zhang* and Meng Ding* and Shaopeng Fu and Jingfeng Zhang and Di Wang},
+  title      = {Benign Overfitting in Adversarial Training of Transformer in Vision},
+  booktitle  = {International Conference on Machine Learning},
+  year       = {2026},
+  abbr       = {ICML},
+  html       = {https://openreview.net/forum?id=9aWJ3xIR6s},
+  selected   = {true},
+  students   = {Jiaming Zhang},
+  topic      = {Controlling Memorization},
+}
+
+@inproceedings{li2026iccl,
+  author     = {Guangyu Li and Meng Ding and Lijie Hu},
+  title      = {Understanding Generalization and Forgetting in In-Context Continual Learning},
+  booktitle  = {International Conference on Machine Learning},
+  year       = {2026},
+  abbr       = {ICML},
+  selected   = {true},
+  students   = {Guangyu Li},
+  topic      = {Managing Memorization},
+}
+
+@inproceedings{xu2026minimax,
+  author     = {Difei Xu and Youming Tao and Meng Ding and Chenglin Fan and Di Wang},
+  title      = {Finding Differentially Private Second-Order Stationary Points in Stochastic Minimax Optimization},
+  booktitle  = {International Conference on Machine Learning},
+  year       = {2026},
+  abbr       = {ICML},
+  selected   = {true},
+  topic      = {Controlling Memorization},
+}
+
+@inproceedings{ding2026feature,
+  author     = {Meng Ding and Mingxi Lei and Shaopeng Fu and Di Wang and Jinhui Xu},
+  title      = {Understanding Private Learning From Feature Perspective},
+  booktitle  = {International Conference on Machine Learning},
+  year       = {2026},
+  abbr       = {ICML},
+  venue_note = {Short version accepted to TPDP 2025},
+  selected   = {true},
+  topic      = {Controlling Memorization},
+}
+
+@inproceedings{zhang2026blackbox,
+  author     = {Jie Zhang and Meng Ding and Yang Liu and Jue Hong and Florian Tram{\`e}r},
+  title      = {Black-box Optimization of LLM Outputs by Asking for Directions},
+  booktitle  = {ICLR Trustworthy AI Workshop},
+  year       = {2026},
+  abbr       = {ICLR Workshop},
+  note       = {Oral},
+  arxiv      = {2506.00759},
+  selected   = {true},
+  topic      = {Controlling Memorization},
+}
+
+@inproceedings{ren2026influence,
+  author     = {Chenyang Ren and Huanyi Xie and Shu Yang and Meng Ding and Lijie Hu and Di Wang},
+  title      = {Evaluating Data Influence in Meta Learning},
+  booktitle  = {International Conference on Learning Representations},
+  year       = {2026},
+  abbr       = {ICLR},
+  arxiv      = {2501.15963},
+  selected   = {true},
+  topic      = {Evaluating Memorization},
+}
+
+@inproceedings{ding2026replay,
+  author     = {Meng Ding and Jinhui Xu and Kaiyi Ji},
+  title      = {Provable Effects of Data Replay in Continual Learning: A Feature Learning Perspective},
+  booktitle  = {International Conference on Artificial Intelligence and Statistics},
+  year       = {2026},
+  abbr       = {AISTATS},
+  selected   = {true},
+  topic      = {Managing Memorization},
+}
+
+@article{ding2025unlearning,
+  author     = {Meng Ding and Rohan Sharma and Changyou Chen and Jinhui Xu and Kaiyi Ji},
+  title      = {Understanding Fine-tuning in Approximate Unlearning: A Theoretical Perspective},
+  journal    = {Transactions on Machine Learning Research},
+  year       = {2025},
+  abbr       = {TMLR},
+  arxiv      = {2410.03833},
+  selected   = {true},
+  topic      = {Controlling Memorization},
+}
+
+@inproceedings{zhang2025rlhf,
+  author     = {Jiaming Zhang and Mingxi Lei and Meng Ding and Mengdi Li and Zihang Xiang and Difei Xu and Jinhui Xu and Di Wang},
+  title      = {Towards User-level Private Reinforcement Learning with Human Feedback},
+  booktitle  = {Conference on Language Modeling},
+  year       = {2025},
+  abbr       = {CoLM},
+  arxiv      = {2502.17515},
+  selected   = {true},
+  students   = {Jiaming Zhang},
+  topic      = {Controlling Memorization},
+}
+
+@inproceedings{ding2025relu,
+  author     = {Meng Ding and Mingxi Lei and Shaowei Wang and Tianhang Zheng and Di Wang and Jinhui Xu},
+  title      = {(Nearly) Optimal Private ReLU Regression},
+  booktitle  = {Conference on Uncertainty in Artificial Intelligence},
+  year       = {2025},
+  abbr       = {UAI},
+  arxiv      = {2503.06009},
+  selected   = {true},
+  topic      = {Controlling Memorization},
+}
+
+@inproceedings{lei2025ttvd,
+  author     = {Mingxi Lei and Chunwei Ma and Meng Ding and Yufan Zhou and Ziyun Huang and Jinhui Xu},
+  title      = {TTVD: Towards a Geometric Framework for Test-Time Adaptation Based on Voronoi Diagram},
+  booktitle  = {International Conference on Learning Representations},
+  year       = {2025},
+  abbr       = {ICLR},
+  html       = {https://openreview.net/forum?id=5sU32OCxgZ},
+  selected   = {true},
+  topic      = {Managing Memorization},
+}
+
+@inproceedings{zhang2025minimax,
+  author     = {Ruijia Zhang and Mingxi Lei and Meng Ding and Jinhui Xu and Di Wang},
+  title      = {Improved Rates of Differentially Private Nonconvex-Strongly-Concave Minimax Optimization},
+  booktitle  = {AAAI Conference on Artificial Intelligence},
+  year       = {2025},
+  abbr       = {AAAI},
+  selected   = {true},
+  students   = {Ruijia Zhang},
+  topic      = {Controlling Memorization},
+}
+
+@inproceedings{ding2024relu,
+  author     = {Meng Ding and Mingxi Lei and Liyang Zhu and Shaowei Wang and Di Wang and Jinhui Xu},
+  title      = {Revisiting Differentially Private (Overparameterized) ReLU Regression},
+  booktitle  = {The Conference on Neural Information Processing Systems},
+  year       = {2024},
+  abbr       = {NeurIPS},
+  pdf        = {https://proceedings.neurips.cc/paper_files/paper/2024/file/6454dcd80b5373daaa97e53ce32c78a1-Paper-Conference.pdf},
+  selected   = {true},
+  topic      = {Controlling Memorization},
+}
+
+@inproceedings{zhu2024truthful,
+  author     = {Liyang Zhu and Amina Manseur and Meng Ding and Jinyan Liu and Jinhui Xu and Di Wang},
+  title      = {Truthful High Dimensional Sparse Linear Regression},
+  booktitle  = {The Conference on Neural Information Processing Systems},
+  year       = {2024},
+  abbr       = {NeurIPS},
+  arxiv      = {2410.13046},
+  selected   = {true},
+  topic      = {Controlling Memorization},
+}
+
+@inproceedings{ding2024forgetting,
+  author     = {Meng Ding and Kaiyi Ji and Di Wang and Jinhui Xu},
+  title      = {Understanding Forgetting in Continual Learning in Linear Regression},
+  booktitle  = {International Conference on Machine Learning},
+  year       = {2024},
+  abbr       = {ICML},
+  arxiv      = {2405.17583},
+  selected   = {true},
+  topic      = {Managing Memorization},
+}
+
+@inproceedings{zhu2024ldp,
+  author     = {Liyang Zhu* and Meng Ding* and Vaneet Aggarwal and Jinhui Xu and Di Wang},
+  title      = {Improved Analysis of Sparse Linear Regression in Local Differential Privacy Model},
+  booktitle  = {International Conference on Learning Representations},
+  year       = {2024},
+  abbr       = {ICLR},
+  arxiv      = {2310.07367},
+  selected   = {true},
+  topic      = {Controlling Memorization},
+}

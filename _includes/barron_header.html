@@ -1,0 +1,28 @@
+{%- assign home = '/' | relative_url -%}
+{%- if page.url == "/" -%}{%- assign home = "" -%}{%- endif -%}
+<div class="header-container">
+  <div class="header-image">
+    <a href="{{ '/images/meee.jpg' | relative_url }}"><img alt="Portrait of Meng Ding" src="{{ '/images/meee.jpg' | relative_url }}"></a>
+  </div>
+  <div class="header-info">
+    <h1>Meng Ding</h1>
+    <p class="text-reset">Assistant Professor</p>
+    <p class="text-reset"><span class="text-plain">Department of Computer Science, University of Massachusetts Boston</span></p>
+    <p class="text-meta">
+      Email: [my first name][my last name] (dot) [cs] (at) gmail (dot) com &nbsp;/&nbsp;
+      {% if site.cv_url and site.cv_url != "" %}<a href="{{ site.cv_url | relative_url }}">CV</a>{% else %}<span title="CV link coming soon">CV</span>{% endif %}
+      {%- if site.scholar_userid and site.scholar_userid != "" %} &nbsp;/&nbsp; <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Scholar</a>{% endif %}
+      {%- if site.github_username and site.github_username != "" %} &nbsp;/&nbsp; <a href="https://github.com/{{ site.github_username }}">GitHub</a>{% endif %}
+    </p>
+  </div>
+</div>
+
+<div class="nav-menu">
+  <a href="{{ home }}#about">About</a>
+  <a href="{{ home }}#research">Research</a>
+  <a href="{{ home }}#news">News</a>
+  <a {% if page.url contains "/publications" %}class="active" {% endif %}href="{{ home }}#publications">Publications</a>
+  <a href="{{ home }}#service">Service</a>
+  <a href="{{ home }}#talks">Talks</a>
+  <a href="{{ home }}#workshops">Workshops</a>
+</div>

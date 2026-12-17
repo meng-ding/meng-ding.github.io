@@ -1,0 +1,36 @@
+name: deploy
+
+# Builds the Jekyll site (jekyll-scholar is not supported by the built-in
+# GitHub Pages builder) and publishes the output to the `gh-pages` branch.
+# GitHub Pages must be set to: Settings -> Pages -> Source = "Deploy from a
+# branch", Branch = gh-pages / (root).
+
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - name: Build
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+      - name: Deploy to gh-pages
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          folder: _site
+          branch: gh-pages

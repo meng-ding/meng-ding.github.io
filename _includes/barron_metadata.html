@@ -1,0 +1,60 @@
+{% assign page_title = site.first_name | append: ' ' | append: site.last_name %}
+{% if page.title and page.url != '/' %}
+  {% assign page_title = page.title | append: ' - ' | append: page_title %}
+{% endif %}
+{% assign page_description = page.description | default: site.description | strip_html | normalize_whitespace | strip %}
+{% assign canonical_url = page.url | absolute_url %}
+{% assign preview_image = page.og_image | default: site.og_image | absolute_url %}
+<meta name="description" content="{{ page_description | escape }}">
+<link rel="canonical" href="{{ canonical_url | escape }}">
+{% if site.serve_og_meta %}
+<meta property="og:title" content="{{ page_title | escape }}">
+<meta property="og:description" content="{{ page_description | escape }}">
+<meta property="og:url" content="{{ canonical_url | escape }}">
+<meta property="og:site_name" content="Meng Ding">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{ preview_image | escape }}">
+<meta property="og:image:alt" content="Meng Ding">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ page_title | escape }}">
+<meta name="twitter:description" content="{{ page_description | escape }}">
+<meta name="twitter:image" content="{{ preview_image | escape }}">
+{% endif %}
+{% if site.serve_schema_org %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "{{ '/' | absolute_url }}#person",
+      "name": "Meng Ding",
+      "url": {{ '/' | absolute_url | jsonify }},
+      "image": {{ '/images/meee.jpg' | absolute_url | jsonify }},
+      "jobTitle": "Assistant Professor",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Massachusetts Boston"
+      },
+      "knowsAbout": ["Trustworthy AI", "Privacy", "Interpretability", "Accountability"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ '/' | absolute_url }}#website",
+      "url": {{ '/' | absolute_url | jsonify }},
+      "name": "Meng Ding",
+      "publisher": {"@id": "{{ '/' | absolute_url }}#person"}
+    },
+    {
+      "@type": "{% if page.url == '/' %}ProfilePage{% else %}WebPage{% endif %}",
+      "@id": {{ canonical_url | append: '#page' | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "name": {{ page_title | jsonify }},
+      "description": {{ page_description | jsonify }},
+      "isPartOf": {"@id": "{{ '/' | absolute_url }}#website"},
+      "{% if page.url == '/' %}mainEntity{% else %}author{% endif %}": {"@id": "{{ '/' | absolute_url }}#person"}
+    }
+  ]
+}
+</script>
+{% endif %}

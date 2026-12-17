@@ -1,0 +1,169 @@
+---
+---
+<!-- _layouts/bib.html: plain-list publication entry (Barron style) -->
+{%- if page.venue_tags -%}
+  {%- assign venue_full = "" -%}
+  {%- if entry.manuscript and entry.abbr == nil -%}
+    {%- assign venue = "Preprint" -%}
+  {%- else -%}
+    {%- assign venue = entry.abbr | default: "" -%}
+    {%- if page.venue_year and venue != "" -%}{%- assign venue = venue | append: " " | append: entry.year -%}{%- endif -%}
+    {%- if entry.booktitle contains "Findings" -%}{%- assign venue = venue | append: " (Findings)" -%}{%- endif -%}
+    {%- if entry.booktitle -%}
+      {%- assign venue_full = entry.booktitle | split: " (" | first -%}
+    {%- elsif entry.journal -%}
+      {%- assign venue_full = entry.journal -%}
+    {%- elsif entry.howpublished -%}
+      {%- assign venue_full = entry.howpublished | split: " (" | first -%}
+    {%- endif -%}
+  {%- endif -%}
+  {%- if entry.note == "Poster" -%}{%- assign venue = venue | append: " (Poster)" -%}{%- endif -%}
+  {%- if venue_full == "" and venue != "Preprint" -%}{%- assign venue_full = venue -%}{%- endif -%}
+{%- endif %}
+{% if page.venue_tags and venue != "" %}<span class="pub-venue">{{ venue }}</span> {% endif %}<strong id="{{ entry.key }}"{% if page.venue_tags %} data-tags="{{ entry.topic | escape }}{% if entry.tags %};{{ entry.tags | escape }}{% endif %}"{% endif %}>{{ entry.title }}</strong><br>{% if page.venue_tags %}<span class="pub-authors">{% endif %}
+{%- for author in entry.author_array -%}
+  {%- assign author_is_self = false -%}
+  {%- assign author_last_name = author.last | remove: "¶" | remove: "&" | remove: "*" | remove: "†" | remove: "^" -%}
+  {%- if site.scholar.last_name contains author_last_name -%}
+    {%- if site.scholar.first_name contains author.first -%}
+      {%- assign author_is_self = true -%}
+    {%- endif -%}
+  {%- endif -%}
+  {%- assign author_full = author.first | append: " " | append: author_last_name -%}
+  {%- assign author_is_student = false -%}
+  {%- if entry.students -%}
+    {%- assign student_names = entry.students | split: "," -%}
+    {%- for s in student_names -%}
+      {%- assign s_clean = s | strip -%}
+      {%- if s_clean == author_full -%}{%- assign author_is_student = true -%}{%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
+  {%- assign author_markers = "" -%}
+  {%- if author.last contains "*" -%}{%- assign author_markers = author_markers | append: "*" -%}{%- endif -%}
+  {%- if author.last contains "†" -%}{%- assign author_markers = author_markers | append: "&dagger;" -%}{%- endif -%}
+  {%- unless forloop.first %}, {% endunless -%}
+  {%- if author_is_self -%}
+    <b class="author-self">{{ author_full }}{{ author_markers }}</b>
+  {%- elsif author_is_student -%}
+    <u class="author-student">{{ author_full }}</u>{{ author_markers }}
+  {%- else -%}
+    {{ author_full }}{{ author_markers }}
+  {%- endif -%}
+{%- endfor -%}{% if page.venue_tags %}</span>{% endif %}<br>
+{%- if page.venue_tags %}
+{%- if venue_full != "" -%}<span class="pub-venue-full">{{ venue_full }}{% if entry.venue_note %}; {{ entry.venue_note }}{% endif %}</span>{% endif %}
+{%- if entry.note and entry.note != "Poster" and entry.manuscript != "true" %} <span class="award-tag">{{ entry.note }}</span>{% endif %}
+{%- assign arxiv_pdf_url = entry.arxiv | prepend: 'https://arxiv.org/pdf/' -%}
+{%- assign pdf_url = "" -%}
+{%- unless entry.pdf == arxiv_pdf_url -%}
+  {%- if entry.pdf -%}
+    {%- if entry.pdf contains '://' -%}{%- assign pdf_url = entry.pdf -%}{%- else -%}{%- assign pdf_url = entry.pdf | prepend: '/assets/pdf/' | relative_url -%}{%- endif -%}
+  {%- elsif entry.arxiv -%}
+    {%- assign pdf_url = arxiv_pdf_url -%}
+  {%- endif -%}
+{%- endunless %}
+{%- capture links %}
+  {%- if pdf_url != "" %}{% include pub_link.html kind="paper" url=pdf_url label="PDF" %}{% endif %}
+  {%- if entry.pdf and entry.arxiv %}{% assign arxiv_url = entry.arxiv | prepend: 'https://arxiv.org/abs/' %}{% if pdf_url != "" %}{% assign arxiv_kind = "arxiv" %}{% else %}{% assign arxiv_kind = "paper" %}{% endif %}{% include pub_link.html kind=arxiv_kind url=arxiv_url label="arXiv" %}{% endif %}
+  {%- if entry.html %}{% include pub_link.html kind="link" url=entry.html label="Link" %}{% endif %}
+  {%- if entry.code %}{% include pub_link.html kind="code" url=entry.code label="Code" %}{% endif %}
+  {%- if entry.slides %}
+    {%- if entry.slides contains '://' %}{% assign slides_url = entry.slides %}{% else %}{% assign slides_url = entry.slides | prepend: '/assets/pdf/' | relative_url %}{% endif %}
+    {%- include pub_link.html kind="slides" url=slides_url label="Slides" %}
+  {%- endif %}
+  {%- if entry.poster %}
+    {%- if entry.poster contains '://' %}{% assign poster_url = entry.poster %}{% else %}{% assign poster_url = entry.poster | prepend: '/assets/pdf/' | relative_url %}{% endif %}
+    {%- include pub_link.html kind="slides" url=poster_url label="Poster" %}
+  {%- endif %}
+  {%- if entry.supp %}
+    {%- if entry.supp contains '://' %}{% assign supp_url = entry.supp %}{% else %}{% assign supp_url = entry.supp | prepend: '/assets/pdf/' | relative_url %}{% endif %}
+    {%- include pub_link.html kind="paper" url=supp_url label="Supp" %}
+  {%- endif %}
+  {%- if entry.blog %}{% include pub_link.html kind="blog" url=entry.blog label="Blog" %}{% endif %}
+  {%- if entry.website %}{% include pub_link.html kind="link" url=entry.website label="Website" %}{% endif %}
+{%- endcapture %}
+{%- if links != "" %}<span class="pub-links">{{ links }}</span>{% endif %}
+{%- else %}
+{%- if entry.manuscript -%}
+<em>Manuscript</em>
+{%- elsif entry.abbr -%}
+<em>{{ entry.abbr }} {{ entry.year }}{% if entry.booktitle contains "Findings" %} (Findings){% endif %}</em>
+{%- elsif entry.type == "article" -%}
+<em>{{ entry.journal }}, {{ entry.year }}</em>
+{%- else -%}
+<em>{{ entry.booktitle }}, {{ entry.year }}</em>
+{%- endif -%}
+{%- if entry.note == "Poster" %} <em>(Poster)</em>{% endif %}
+{%- if entry.note and entry.note != "Poster" and entry.manuscript != "true" %} <span class="award-tag">{{ entry.note }}</span>{% endif %}
+{%- assign arxiv_pdf_url = entry.arxiv | prepend: 'https://arxiv.org/pdf/' -%}
+{%- unless entry.pdf == arxiv_pdf_url %}
+{%- if entry.pdf %}
+{%- if entry.pdf contains '://' %}
+&nbsp;[<a href="{{ entry.pdf }}">pdf</a>]
+{%- else %}
+&nbsp;[<a href="{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}">pdf</a>]
+{%- endif %}
+{%- elsif entry.arxiv %}
+&nbsp;[<a href="https://arxiv.org/pdf/{{ entry.arxiv }}">pdf</a>]
+{%- endif %}
+{%- endunless %}
+{%- if entry.pdf and entry.arxiv %}
+&nbsp;[<a href="https://arxiv.org/abs/{{ entry.arxiv }}">arXiv</a>]
+{%- endif %}
+{%- if entry.html %}
+&nbsp;[<a href="{{ entry.html }}">link</a>]
+{%- endif %}
+{%- if entry.code %}
+&nbsp;[<a href="{{ entry.code }}">code</a>]
+{%- endif %}
+{%- if entry.slides %}
+{%- if entry.slides contains '://' %}
+&nbsp;[<a href="{{ entry.slides }}">slides</a>]
+{%- else %}
+&nbsp;[<a href="{{ entry.slides | prepend: '/assets/pdf/' | relative_url }}">slides</a>]
+{%- endif %}
+{%- endif %}
+{%- if entry.poster %}
+{%- if entry.poster contains '://' %}
+&nbsp;[<a href="{{ entry.poster }}">poster</a>]
+{%- else %}
+&nbsp;[<a href="{{ entry.poster | prepend: '/assets/pdf/' | relative_url }}">poster</a>]
+{%- endif %}
+{%- endif %}
+{%- if entry.supp %}
+{%- if entry.supp contains '://' %}
+&nbsp;[<a href="{{ entry.supp }}">supp</a>]
+{%- else %}
+&nbsp;[<a href="{{ entry.supp | prepend: '/assets/pdf/' | relative_url }}">supp</a>]
+{%- endif %}
+{%- endif %}
+{%- if entry.blog %}
+&nbsp;[<a href="{{ entry.blog }}">blog</a>]
+{%- endif %}
+{%- if entry.website %}
+&nbsp;[<a href="{{ entry.website }}">website</a>]
+{%- endif %}
+{%- endif %}
+{%- if entry.topic or entry.summary %}
+<div class="pub-description">
+  {%- if entry.topic %}<span class="pub-topic{% if page.venue_tags %} pub-topic--outline{% elsif entry.topic == 'Controlling Memorization' %} pub-topic--security{% elsif entry.topic == 'Managing Memorization' %} pub-topic--mlprivacy{% elsif entry.topic == 'Evaluating Memorization' %} pub-topic--dataprivacy{% endif %}">{{ entry.topic }}</span>{% endif %}
+  {%- if page.venue_tags and entry.tags %}{% assign extra_tags = entry.tags | split: ";" %}{% for tag in extra_tags %}<span class="pub-topic pub-topic--outline">{{ tag | strip }}</span>{% endfor %}{% endif %}
+  {% if entry.summary %}<span class="pub-summary">{{ entry.summary }}</span>{% endif %}
+</div>
+{%- endif %}
+{%- assign impact = site.data.paper_impact[entry.key] %}
+{%- if impact %}
+{% include paper_impact.html impact=impact %}
+{%- endif %}
+{%- comment -%}
+Media coverage. BibTeX convention:
+coverage = {TechXplore|https://...; AI Era|https://...}
+{%- endcomment -%}
+{%- if entry.coverage %}
+<br>Media Coverage:
+{%- assign cov_items = entry.coverage | split: ";" -%}
+{%- for cov in cov_items -%}
+{%- assign cov_parts = cov | split: "|" %}
+[<a href="{{ cov_parts[1] | strip }}">{{ cov_parts[0] | strip }}</a>]
+{%- endfor %}
+{%- endif %}

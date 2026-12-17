@@ -1,0 +1,110 @@
+# -----------------------------------------------------------------------------
+# Site settings
+# Based on yuntaod/researchpage (barron-style branch), built on al-folio.
+# -----------------------------------------------------------------------------
+
+title: Meng Ding
+first_name: Meng
+middle_name:
+last_name: Ding
+email: # intentionally empty: the homepage shows a non-mailto, obfuscated address
+description: >
+  Meng Ding is an Assistant Professor in the Department of Computer Science at UMass Boston, working on trustworthy AI, particularly privacy, interpretability, and accountability.
+keywords:
+
+lang: en
+
+url: https://meng-ding.github.io # the base hostname & protocol for your site
+baseurl: # the subpath of your site, e.g. /blog/
+last_updated: false
+
+# -----------------------------------------------------------------------------
+# Open Graph & Schema.org
+# -----------------------------------------------------------------------------
+
+serve_og_meta: true
+serve_schema_org: true
+og_image: /images/meee.jpg
+
+# -----------------------------------------------------------------------------
+# Social integration (leave empty unless the profile exists)
+# -----------------------------------------------------------------------------
+
+github_username:
+linkedin_username:
+scholar_userid:
+orcid_id:
+cv_url: # TODO: link to CV PDF (e.g. /files/Meng_Ding_CV.pdf); the header shows a placeholder until set
+
+# -----------------------------------------------------------------------------
+# Analytics (none configured)
+# -----------------------------------------------------------------------------
+
+enable_google_analytics: false
+google_analytics:
+
+# -----------------------------------------------------------------------------
+# Collections
+# -----------------------------------------------------------------------------
+
+collections:
+  news:
+    output: false
+
+# -----------------------------------------------------------------------------
+# Jekyll settings
+# -----------------------------------------------------------------------------
+
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+
+include: ['_pages']
+exclude:
+  - bin
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - README.md
+  - LICENSE
+keep_files:
+  - .nojekyll
+  - .git
+
+plugins:
+  - jekyll-link-attributes
+  - jekyll/scholar
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+# -----------------------------------------------------------------------------
+# Jekyll Scholar
+# -----------------------------------------------------------------------------
+
+scholar:
+  last_name: [Ding]
+  first_name: [Meng]
+
+  style: apa
+  locale: en
+
+  source: /_bibliography/
+  bibliography: papers.bib
+  bibliography_template: bib
+  bibtex_filters: [latex, smallcaps, superscript]
+
+  replace_strings: true
+  join_strings: true
+
+  query: "@*"
+
+# -----------------------------------------------------------------------------
+# Jekyll Link Attributes (open external links in a new tab)
+# -----------------------------------------------------------------------------
+
+external_links:
+  enabled: true
+  rel: external nofollow noopener
+  target: _blank
+  exclude:
