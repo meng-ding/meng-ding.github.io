@@ -20,9 +20,7 @@
 <div class="nav-menu">
   <a href="{{ home }}#about">About</a>
   <a href="{{ home }}#research">Research</a>
-  <a href="{{ home }}#news">News</a>
   <a {% if page.url contains "/publications" %}class="active" {% endif %}href="{{ home }}#publications">Publications</a>
   <a href="{{ home }}#service">Service</a>
-  <a href="{{ home }}#talks">Talks</a>
   <a {% if page.url contains "/blog/" %}class="active" {% endif %}href="{{ '/blog/' | relative_url }}">Blog</a>
 </div>
