@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://meng-ding.github.io/sitemap.xml
