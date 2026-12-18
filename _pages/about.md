@@ -90,7 +90,10 @@ hide_topic: true
         </div>
         <p class="pub-legend">* indicates equal contribution, &dagger; indicates corresponding author, and <u>underlined</u> names indicate students I (co-)supervised.</p>
         <div class="pub-annotated">
-        {% bibliography -f {{ site.scholar.bibliography }} -q @*[selected=true] %}
+        {%- for t in site.data.topics %}
+        <h3 class="section-topic">{{ t.key | escape }}</h3>
+        {% bibliography -f {{ site.scholar.bibliography }} -q @*[selected=true&&topic={{t.key}}] %}
+        {%- endfor %}
         </div>
       </td>
     </tr>
