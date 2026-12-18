@@ -5,7 +5,8 @@
 % Custom fields used by _layouts/bib.html:
 %   abbr       short venue tag shown in the blue pill (year is appended automatically)
 %   students   comma-separated full names of students (rendered underlined)
-%   topic      one of: Controlling Memorization | Managing Memorization | Evaluating Memorization
+%   topic      research direction, one of the keys in _data/topics.yml
+%   tags       semicolon-separated fine-grained tags, from _data/tags.yml
 %   selected   true = listed on the homepage (Selected Publications)
 %   manuscript true = listed under Preprints on /publications/
 %   venue_note extra venue text (e.g. short version at another venue)
@@ -23,7 +24,8 @@
   arxiv      = {2602.00329},
   manuscript = {true},
   students   = {Zeqing Zhang},
-  topic      = {Evaluating Memorization},
+  topic      = {Attribution & LLM Agents},
+  tags       = {Data Attribution},
 }
 
 @unpublished{zhang2026dpmemorization,
@@ -35,7 +37,8 @@
   arxiv      = {2602.03872},
   manuscript = {true},
   students   = {Jiaming Zhang, Huanyi Xie},
-  topic      = {Controlling Memorization},
+  topic      = {Privacy-Preserving Learning},
+  tags       = {Differential Privacy; Learning Theory},
 }
 
 @unpublished{zhang2026topology,
@@ -44,7 +47,8 @@
   year       = {2026},
   manuscript = {true},
   students   = {Zeqing Zhang},
-  topic      = {Evaluating Memorization},
+  topic      = {Attribution & LLM Agents},
+  tags       = {Data Attribution},
 }
 
 @unpublished{he2026structured,
@@ -52,7 +56,8 @@
   title      = {Structured Turn Memory: Slot-Aware Storage, Compression, and Retrieval for Long-Horizon Agent},
   year       = {2026},
   manuscript = {true},
-  topic      = {Managing Memorization},
+  topic      = {Attribution & LLM Agents},
+  tags       = {LLM Agents},
 }
 
 @unpublished{zhang2026nada,
@@ -61,7 +66,8 @@
   year       = {2026},
   manuscript = {true},
   students   = {Yingqi Zhang},
-  topic      = {Evaluating Memorization},
+  topic      = {Attribution & LLM Agents},
+  tags       = {Data Attribution},
 }
 
 @unpublished{li2026notall,
@@ -71,7 +77,8 @@
   arxiv      = {2610.21230},
   manuscript = {true},
   students   = {Jie Li},
-  topic      = {Controlling Memorization},
+  topic      = {Privacy-Preserving Learning},
+  tags       = {Unlearning},
 }
 
 @unpublished{xu2026dpdro,
@@ -80,7 +87,8 @@
   year       = {2026},
   arxiv      = {2602.16155},
   manuscript = {true},
-  topic      = {Controlling Memorization},
+  topic      = {Privacy-Preserving Learning},
+  tags       = {Differential Privacy; Optimization},
 }
 
 @unpublished{fu2026counterfactual,
@@ -88,7 +96,8 @@
   title      = {Counterfactual and Verbatim Memorization Disagree: From In-context Learning Theory to LLM Data Selection},
   year       = {2026},
   manuscript = {true},
-  topic      = {Evaluating Memorization},
+  topic      = {Theoretical Foundations},
+  tags       = {Learning Theory},
 }
 
 @unpublished{zhang2026shuffled,
@@ -97,7 +106,8 @@
   year       = {2026},
   arxiv      = {2610.32822},
   manuscript = {true},
-  topic      = {Controlling Memorization},
+  topic      = {Privacy-Preserving Learning},
+  tags       = {Differential Privacy},
 }
 
 @unpublished{ding2026clip,
@@ -106,7 +116,8 @@
   year       = {2026},
   manuscript = {true},
   students   = {Huanyi Xie, Xutao Mao},
-  topic      = {Managing Memorization},
+  topic      = {Theoretical Foundations},
+  tags       = {Optimization},
 }
 
 % ----------------------------------------------------------------------------
@@ -121,7 +132,8 @@
   abbr       = {ICLR},
   selected   = {true},
   students   = {Gaoyuan Du},
-  topic      = {Evaluating Memorization},
+  topic      = {Attribution & LLM Agents},
+  tags       = {Data Attribution; LLM Agents},
 }
 
 @inproceedings{li2027decentralized,
@@ -132,7 +144,8 @@
   abbr       = {ICLR},
   selected   = {true},
   students   = {Guangyu Li},
-  topic      = {Managing Memorization},
+  topic      = {Theoretical Foundations},
+  tags       = {Learning Theory; Optimization},
 }
 
 @inproceedings{yang2027memjoin,
@@ -144,7 +157,8 @@
   arxiv      = {2610.24359},
   selected   = {true},
   students   = {Qishun Yang},
-  topic      = {Controlling Memorization},
+  topic      = {Attribution & LLM Agents},
+  tags       = {LLM Agents; LLM Privacy & Safety},
 }
 
 @inproceedings{he2026mosaic,
@@ -154,7 +168,8 @@
   year       = {2026},
   abbr       = {NeurIPS},
   selected   = {true},
-  topic      = {Managing Memorization},
+  topic      = {Attribution & LLM Agents},
+  tags       = {LLM Agents},
 }
 
 @inproceedings{ding2026dpreward,
@@ -165,7 +180,8 @@
   abbr       = {NeurIPS},
   venue_note = {Short version accepted to TPDP 2026},
   selected   = {true},
-  topic      = {Controlling Memorization},
+  topic      = {Privacy-Preserving Learning},
+  tags       = {Differential Privacy; Learning Theory},
 }
 
 @inproceedings{dong2026crosslingual,
@@ -176,7 +192,8 @@
   abbr       = {EMNLP},
   arxiv      = {2506.00759},
   selected   = {true},
-  topic      = {Controlling Memorization},
+  topic      = {Privacy-Preserving Learning},
+  tags       = {LLM Privacy & Safety},
 }
 
 @inproceedings{he2026scaffold,
@@ -186,7 +203,8 @@
   year       = {2026},
   abbr       = {EMNLP},
   selected   = {true},
-  topic      = {Managing Memorization},
+  topic      = {Attribution & LLM Agents},
+  tags       = {LLM Agents},
 }
 
 @inproceedings{zhang2026benign,
@@ -198,7 +216,8 @@
   html       = {https://openreview.net/forum?id=9aWJ3xIR6s},
   selected   = {true},
   students   = {Jiaming Zhang},
-  topic      = {Controlling Memorization},
+  topic      = {Theoretical Foundations},
+  tags       = {Learning Theory},
 }
 
 @inproceedings{li2026iccl,
@@ -209,7 +228,8 @@
   abbr       = {ICML},
   selected   = {true},
   students   = {Guangyu Li},
-  topic      = {Managing Memorization},
+  topic      = {Theoretical Foundations},
+  tags       = {Learning Theory; Continual Learning},
 }
 
 @inproceedings{xu2026minimax,
@@ -219,7 +239,8 @@
   year       = {2026},
   abbr       = {ICML},
   selected   = {true},
-  topic      = {Controlling Memorization},
+  topic      = {Privacy-Preserving Learning},
+  tags       = {Differential Privacy; Optimization},
 }
 
 @inproceedings{ding2026feature,
@@ -230,7 +251,8 @@
   abbr       = {ICML},
   venue_note = {Short version accepted to TPDP 2025},
   selected   = {true},
-  topic      = {Controlling Memorization},
+  topic      = {Privacy-Preserving Learning},
+  tags       = {Differential Privacy; Learning Theory},
 }
 
 @inproceedings{zhang2026blackbox,
@@ -240,9 +262,10 @@
   year       = {2026},
   abbr       = {ICLR Workshop},
   note       = {Oral},
-  arxiv      = {2506.00759},
+  arxiv      = {2510.16794},
   selected   = {true},
-  topic      = {Controlling Memorization},
+  topic      = {Attribution & LLM Agents},
+  tags       = {LLM Privacy & Safety; Optimization},
 }
 
 @inproceedings{ren2026influence,
@@ -253,7 +276,8 @@
   abbr       = {ICLR},
   arxiv      = {2501.15963},
   selected   = {true},
-  topic      = {Evaluating Memorization},
+  topic      = {Attribution & LLM Agents},
+  tags       = {Data Attribution},
 }
 
 @inproceedings{ding2026replay,
@@ -263,7 +287,8 @@
   year       = {2026},
   abbr       = {AISTATS},
   selected   = {true},
-  topic      = {Managing Memorization},
+  topic      = {Theoretical Foundations},
+  tags       = {Learning Theory; Continual Learning},
 }
 
 @article{ding2025unlearning,
@@ -274,7 +299,8 @@
   abbr       = {TMLR},
   arxiv      = {2410.03833},
   selected   = {true},
-  topic      = {Controlling Memorization},
+  topic      = {Privacy-Preserving Learning},
+  tags       = {Unlearning; Learning Theory},
 }
 
 @inproceedings{zhang2025rlhf,
@@ -286,7 +312,8 @@
   arxiv      = {2502.17515},
   selected   = {true},
   students   = {Jiaming Zhang},
-  topic      = {Controlling Memorization},
+  topic      = {Privacy-Preserving Learning},
+  tags       = {Differential Privacy},
 }
 
 @inproceedings{ding2025relu,
@@ -297,7 +324,8 @@
   abbr       = {UAI},
   arxiv      = {2503.06009},
   selected   = {true},
-  topic      = {Controlling Memorization},
+  topic      = {Privacy-Preserving Learning},
+  tags       = {Differential Privacy; Learning Theory},
 }
 
 @inproceedings{lei2025ttvd,
@@ -308,7 +336,8 @@
   abbr       = {ICLR},
   html       = {https://openreview.net/forum?id=5sU32OCxgZ},
   selected   = {true},
-  topic      = {Managing Memorization},
+  topic      = {Theoretical Foundations},
+  tags       = {Continual Learning},
 }
 
 @inproceedings{zhang2025minimax,
@@ -319,7 +348,8 @@
   abbr       = {AAAI},
   selected   = {true},
   students   = {Ruijia Zhang},
-  topic      = {Controlling Memorization},
+  topic      = {Privacy-Preserving Learning},
+  tags       = {Differential Privacy; Optimization},
 }
 
 @inproceedings{ding2024relu,
@@ -330,7 +360,8 @@
   abbr       = {NeurIPS},
   pdf        = {https://proceedings.neurips.cc/paper_files/paper/2024/file/6454dcd80b5373daaa97e53ce32c78a1-Paper-Conference.pdf},
   selected   = {true},
-  topic      = {Controlling Memorization},
+  topic      = {Privacy-Preserving Learning},
+  tags       = {Differential Privacy; Learning Theory},
 }
 
 @inproceedings{zhu2024truthful,
@@ -341,7 +372,8 @@
   abbr       = {NeurIPS},
   arxiv      = {2410.13046},
   selected   = {true},
-  topic      = {Controlling Memorization},
+  topic      = {Privacy-Preserving Learning},
+  tags       = {Differential Privacy},
 }
 
 @inproceedings{ding2024forgetting,
@@ -352,7 +384,8 @@
   abbr       = {ICML},
   arxiv      = {2405.17583},
   selected   = {true},
-  topic      = {Managing Memorization},
+  topic      = {Theoretical Foundations},
+  tags       = {Learning Theory; Continual Learning},
 }
 
 @inproceedings{zhu2024ldp,
@@ -363,5 +396,6 @@
   abbr       = {ICLR},
   arxiv      = {2310.07367},
   selected   = {true},
-  topic      = {Controlling Memorization},
+  topic      = {Privacy-Preserving Learning},
+  tags       = {Differential Privacy; Learning Theory},
 }

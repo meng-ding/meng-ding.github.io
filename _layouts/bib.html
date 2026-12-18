@@ -1,6 +1,6 @@
 ---
 ---
-<!-- _layouts/bib.html: plain-list publication entry (Barron style) -->
+{%- comment -%} Plain-list publication entry {%- endcomment -%}
 {%- if page.venue_tags -%}
   {%- assign venue_full = "" -%}
   {%- if entry.manuscript and entry.abbr == nil -%}
@@ -146,7 +146,7 @@
 {%- endif %}
 {%- if entry.topic or entry.summary %}
 <div class="pub-description">
-  {%- if entry.topic %}<span class="pub-topic{% if page.venue_tags %} pub-topic--outline{% elsif entry.topic == 'Controlling Memorization' %} pub-topic--security{% elsif entry.topic == 'Managing Memorization' %} pub-topic--mlprivacy{% elsif entry.topic == 'Evaluating Memorization' %} pub-topic--dataprivacy{% endif %}">{{ entry.topic }}</span>{% endif %}
+  {%- if entry.topic and page.hide_topic != true %}<span class="pub-topic pub-topic--outline">{{ entry.topic }}</span>{% endif %}
   {%- if page.venue_tags and entry.tags %}{% assign extra_tags = entry.tags | split: ";" %}{% for tag in extra_tags %}<span class="pub-topic pub-topic--outline">{{ tag | strip }}</span>{% endfor %}{% endif %}
   {% if entry.summary %}<span class="pub-summary">{{ entry.summary }}</span>{% endif %}
 </div>

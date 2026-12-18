@@ -1,0 +1,9 @@
+# Fine-grained tags (filter buttons on /publications/); must match `tags` in papers.bib.
+- "Learning Theory"
+- "Optimization"
+- "Continual Learning"
+- "Differential Privacy"
+- "Unlearning"
+- "LLM Privacy & Safety"
+- "Data Attribution"
+- "LLM Agents"

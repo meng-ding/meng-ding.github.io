@@ -4,6 +4,7 @@ title: About
 permalink: /
 venue_tags: true
 venue_year: true
+hide_topic: true
 ---
 
 <!-- About Section -->
@@ -26,23 +27,23 @@ venue_year: true
     <tr>
       <td class="section-cell">
         <h2 id="research">Research</h2>
-        <p>My current research focuses on three directions:</p>
+        <p>My research centers on trustworthy AI, with three connected directions:</p>
 
         <div class="research-pillars">
           <div class="pillar pillar--discovery">
-            <div class="pillar-title">🔒 Controlling Memorization</div>
-            <div class="pillar-sub">Trustworthiness &amp; Privacy</div>
-            <div class="pillar-detail">Limiting what models memorize and leak, through differentially private learning such as <a href="https://arxiv.org/abs/2502.17515">private RLHF</a> and <a href="https://arxiv.org/abs/2503.06009">private ReLU regression</a>, <a href="https://arxiv.org/abs/2410.03833">machine unlearning</a>, and privacy risks in <a href="https://arxiv.org/abs/2506.00759">LLMs</a> and <a href="https://arxiv.org/abs/2610.24359">agents</a>.</div>
+            <div class="pillar-title">📐 Theoretical Foundations</div>
+            <div class="pillar-sub">How models learn, generalize, and forget</div>
+            <div class="pillar-detail">Analyzing learning dynamics and generalization, from <a href="https://arxiv.org/abs/2604.19724">benign overfitting in adversarial training</a> to <a href="https://arxiv.org/abs/2405.17583">forgetting in continual learning</a>, alongside a geometric framework for <a href="https://openreview.net/forum?id=5sU32OCxgZ">test-time adaptation</a>.</div>
           </div>
           <div class="pillar pillar--mitigation">
-            <div class="pillar-title">🧠 Managing Memorization</div>
-            <div class="pillar-sub">Continual Learning &amp; Adaptability</div>
-            <div class="pillar-detail">Understanding how models retain and forget knowledge as they adapt, from <a href="https://arxiv.org/abs/2405.17583">forgetting in continual learning</a> to <a href="https://openreview.net/forum?id=5sU32OCxgZ">test-time adaptation</a> and memory in long-horizon language agents.</div>
+            <div class="pillar-title">🔒 Privacy-Preserving Learning</div>
+            <div class="pillar-sub">Learning from data without exposing it</div>
+            <div class="pillar-detail">Developing and analyzing differentially private methods for <a href="https://arxiv.org/abs/2503.06009">ReLU regression</a>, <a href="https://arxiv.org/abs/2310.07367">sparse linear regression</a>, and <a href="https://arxiv.org/abs/2502.17515">RLHF</a>, and studying <a href="https://arxiv.org/abs/2410.03833">machine unlearning</a>.</div>
           </div>
           <div class="pillar pillar--threat">
-            <div class="pillar-title">🔍 Evaluating Memorization</div>
-            <div class="pillar-sub">Data Attribution &amp; Accountability</div>
-            <div class="pillar-detail">Tracing model behavior back to the training data, such as <a href="https://arxiv.org/abs/2501.15963">data influence in meta learning</a>, <a href="https://arxiv.org/abs/2602.00329">in-run data Shapley</a>, and cross-episode memory attribution for self-improving agents.</div>
+            <div class="pillar-title">🔍 Attribution &amp; LLM Agents</div>
+            <div class="pillar-sub">Tracing and safeguarding model behavior</div>
+            <div class="pillar-detail">Tracing model behavior to data through <a href="https://arxiv.org/abs/2602.00329">in-run data Shapley</a> and <a href="https://arxiv.org/abs/2501.15963">influence in meta learning</a>, and examining <a href="https://arxiv.org/abs/2610.24359">latent privacy risks in agents</a> and <a href="https://arxiv.org/abs/2510.16794">black-box optimization of LLM outputs</a>.</div>
           </div>
         </div>
       </td>
@@ -91,7 +92,7 @@ venue_year: true
         <div class="pub-annotated">
         {% assign pillar_topics = site.data.topics %}
         {%- for t in pillar_topics %}
-        <h3 class="section-topic">{{ t.title }}</h3>
+        <h3 class="section-topic">{{ t.key | escape }}</h3>
         {% bibliography -f {{ site.scholar.bibliography }} -q @*[selected=true&&topic={{t.key}}] %}
         {%- endfor %}
         </div>

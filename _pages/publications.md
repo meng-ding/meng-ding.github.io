@@ -18,7 +18,10 @@ redirect_from:
         <div class="pub-filters">
           <button type="button" class="section-chip is-active" data-filter="all">All</button>
           {%- for t in site.data.topics %}
-          <button type="button" class="section-chip" data-filter="{{ t.key | escape }}">{{ t.key }}</button>
+          <button type="button" class="section-chip" data-filter="{{ t.key | escape }}">{{ t.key | escape }}</button>
+          {%- endfor %}
+          {%- for tag in site.data.tags %}
+          <button type="button" class="section-chip" data-filter="{{ tag | escape }}">{{ tag | escape }}</button>
           {%- endfor %}
         </div>
         <p class="pub-legend">* indicates equal contribution, &dagger; indicates corresponding author, and <u>underlined</u> names indicate students I (co-)supervised.</p>

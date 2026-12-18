@@ -1,7 +1,4 @@
 # The three research directions. `key` must match the `topic` field in papers.bib.
-- key: Controlling Memorization
-  title: Controlling Memorization (Trustworthiness & Privacy)
-- key: Managing Memorization
-  title: Managing Memorization (Continual Learning & Adaptability)
-- key: Evaluating Memorization
-  title: Evaluating Memorization (Data Attribution & Accountability)
+- key: "Theoretical Foundations"
+- key: "Privacy-Preserving Learning"
+- key: "Attribution & LLM Agents"

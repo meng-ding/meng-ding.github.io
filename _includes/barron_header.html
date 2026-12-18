@@ -9,8 +9,8 @@
     <p class="text-reset">Assistant Professor</p>
     <p class="text-reset"><span class="text-plain">Department of Computer Science, University of Massachusetts Boston</span></p>
     <p class="text-meta">
-      Email: [my first name][my last name] (dot) [cs] (at) gmail (dot) com &nbsp;/&nbsp;
-      {% if site.cv_url and site.cv_url != "" %}<a href="{{ site.cv_url | relative_url }}">CV</a>{% else %}<span title="CV link coming soon">CV</span>{% endif %}
+      Email: [my first name][my last name] (dot) [cs] (at) gmail (dot) com
+      {%- if site.linkedin_username and site.linkedin_username != "" %} &nbsp;/&nbsp; <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/">LinkedIn</a>{% endif %}
       {%- if site.scholar_userid and site.scholar_userid != "" %} &nbsp;/&nbsp; <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Scholar</a>{% endif %}
       {%- if site.github_username and site.github_username != "" %} &nbsp;/&nbsp; <a href="https://github.com/{{ site.github_username }}">GitHub</a>{% endif %}
     </p>
