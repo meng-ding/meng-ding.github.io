@@ -24,5 +24,5 @@
   <a {% if page.url contains "/publications" %}class="active" {% endif %}href="{{ home }}#publications">Publications</a>
   <a href="{{ home }}#service">Service</a>
   <a href="{{ home }}#talks">Talks</a>
-  <a href="{{ home }}#workshops">Workshops</a>
+  <a {% if page.url contains "/blog/" %}class="active" {% endif %}href="{{ '/blog/' | relative_url }}">Blog</a>
 </div>

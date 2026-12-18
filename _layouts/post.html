@@ -1,0 +1,18 @@
+---
+layout: barron
+---
+<table class="section-table section-table--spaced">
+  <tbody>
+    <tr>
+      <td class="section-cell">
+        <div class="post-header">
+          <h1 class="post-title">{{ page.title }}</h1>
+          <p class="post-meta">{{ page.date | date: '%B %-d, %Y' }}</p>
+        </div>
+        <article class="post-content">
+          {{ content }}
+        </article>
+      </td>
+    </tr>
+  </tbody>
+</table>

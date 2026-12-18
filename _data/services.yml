@@ -1,10 +1,18 @@
-# Service list shown in the homepage "Service" section.
-# Content follows the previous services.html (commit 5bf5ae1).
+# Service list shown in the homepage "Service" section, in display order.
+- title: Workshop Organizer
+  abbrs: '<a href="https://cdm27.github.io/">Workshop on Controllable Data Memorization for Trustworthy AI (CDM 2027)</a>, at the 2027 ACM International Conference on Trustworthy and Responsible AI and Computing Systems (ACM TRUST 2027)'
+
+- title: TPC Co-Chair
+  abbrs: "IEEE INFOCOM 2027 Demo/Posters Track; TrustNet 2027; IEEE WoWMoM 2027"
+
+- title: Co-Local Chair
+  abbrs: "ACM BCB 2027"
+
 - title: Area Chair
   abbrs: '<a href="https://iclr.cc">ICLR 2027</a>, <a href="https://icml.cc">ICML 2027</a>'
 
 - title: Conference Reviewer
-  abbrs: "2026: AAAI, AISTATS, ICLR, ICML, NeurIPS<br>2025: AISTATS, ICLR, ICML, NeurIPS, DATA-FM@ICLR 2025<br>2024: AISTATS, ICLR, ICML, NeurIPS<br>Also: UAI 2025–2026, CVPR 2026, AISTATS 2027"
+  abbrs: "2026: AAAI, AISTATS, ICLR, ICML, NeurIPS<br>2025: AISTATS, ICLR, ICML, NeurIPS<br>2024: AISTATS, ICLR, ICML, NeurIPS<br>Also: UAI 2025–2027, CVPR 2026, AISTATS 2027"
 
 - title: Journal Reviewer
   abbrs: "IEEE Transactions on Pattern Analysis and Machine Intelligence, Neurocomputing, Signal Processing, IEEE Transactions on Networking, IEEE Transactions on Information Forensics and Security (TIFS), ACM Transactions on Probabilistic Machine Learning"

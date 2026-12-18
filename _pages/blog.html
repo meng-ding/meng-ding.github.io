@@ -1,0 +1,31 @@
+---
+layout: barron
+title: Blog
+permalink: /blog/
+---
+
+<!-- Blog Section: lists every Markdown file in _posts/ automatically -->
+<table class="section-table section-table--spaced">
+  <tbody>
+    <tr>
+      <td class="section-cell">
+        <h2>Blog</h2>
+        {%- if site.posts.size == 0 %}
+        <p>Coming soon.</p>
+        {%- endif %}
+        {%- assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+        {%- for year in posts_by_year %}
+        <h3 class="section-year">{{ year.name }}</h3>
+        <ul class="blog-list">
+          {%- for post in year.items %}
+          <li>
+            <a class="blog-item-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+            <div class="blog-item-meta">{{ post.date | date: '%B %-d, %Y' }}</div>
+          </li>
+          {%- endfor %}
+        </ul>
+        {%- endfor %}
+      </td>
+    </tr>
+  </tbody>
+</table>

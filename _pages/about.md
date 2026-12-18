@@ -41,7 +41,7 @@ hide_topic: true
             <div class="pillar-detail">Developing and analyzing differentially private methods for <a href="https://arxiv.org/abs/2503.06009">ReLU regression</a>, <a href="https://arxiv.org/abs/2310.07367">sparse linear regression</a>, and <a href="https://arxiv.org/abs/2502.17515">RLHF</a>, and studying <a href="https://arxiv.org/abs/2410.03833">machine unlearning</a>.</div>
           </div>
           <div class="pillar pillar--threat">
-            <div class="pillar-title">🔍 Attribution &amp; LLM Agents</div>
+            <div class="pillar-title">🔍 Attribution &amp; Privacy in LLM Agents</div>
             <div class="pillar-sub">Tracing and safeguarding model behavior</div>
             <div class="pillar-detail">Tracing model behavior to data through <a href="https://arxiv.org/abs/2602.00329">in-run data Shapley</a> and <a href="https://arxiv.org/abs/2501.15963">influence in meta learning</a>, and examining <a href="https://arxiv.org/abs/2610.24359">latent privacy risks in agents</a> and <a href="https://arxiv.org/abs/2510.16794">black-box optimization of LLM outputs</a>.</div>
           </div>
@@ -90,11 +90,7 @@ hide_topic: true
         </div>
         <p class="pub-legend">* indicates equal contribution, &dagger; indicates corresponding author, and <u>underlined</u> names indicate students I (co-)supervised.</p>
         <div class="pub-annotated">
-        {% assign pillar_topics = site.data.topics %}
-        {%- for t in pillar_topics %}
-        <h3 class="section-topic">{{ t.key | escape }}</h3>
-        {% bibliography -f {{ site.scholar.bibliography }} -q @*[selected=true&&topic={{t.key}}] %}
-        {%- endfor %}
+        {% bibliography -f {{ site.scholar.bibliography }} -q @*[selected=true] %}
         </div>
       </td>
     </tr>
@@ -126,22 +122,6 @@ hide_topic: true
         <ul class="list-compact">
           {% for talk in site.data.talks %}
           <li>{{ talk.text }}, {{ talk.year }}</li>
-          {% endfor %}
-        </ul>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<!-- Co-organized Workshops & Service Section -->
-<table class="section-table">
-  <tbody>
-    <tr>
-      <td class="section-cell">
-        <h2 id="workshops">Recent Co-organized Workshops &amp; Service</h2>
-        <ul class="list-compact">
-          {% for w in site.data.workshops %}
-          <li><b>{{ w.role }}</b>, {{ w.event }}</li>
           {% endfor %}
         </ul>
       </td>

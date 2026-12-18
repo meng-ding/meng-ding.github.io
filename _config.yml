@@ -46,6 +46,15 @@ google_analytics:
 # Collections
 # -----------------------------------------------------------------------------
 
+# Blog: add _posts/YYYY-MM-DD-title.md (front matter needs only `title`)
+permalink: /blog/:year/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
 collections:
   news:
     output: false
