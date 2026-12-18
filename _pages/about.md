@@ -41,9 +41,9 @@ hide_topic: true
             <div class="pillar-detail">Developing and analyzing differentially private methods for <a href="https://arxiv.org/abs/2503.06009">ReLU regression</a>, <a href="https://arxiv.org/abs/2310.07367">sparse linear regression</a>, and <a href="https://arxiv.org/abs/2502.17515">RLHF</a>, and studying <a href="https://arxiv.org/abs/2410.03833">machine unlearning</a>.</div>
           </div>
           <div class="pillar pillar--threat">
-            <div class="pillar-title">🔍 Attribution &amp; Privacy in LLM Agents</div>
-            <div class="pillar-sub">Tracing and safeguarding model behavior</div>
-            <div class="pillar-detail">Tracing model behavior to data through <a href="https://arxiv.org/abs/2602.00329">in-run data Shapley</a> and <a href="https://arxiv.org/abs/2501.15963">influence in meta learning</a>, and examining <a href="https://arxiv.org/abs/2610.24359">latent privacy risks in agents</a> and <a href="https://arxiv.org/abs/2510.16794">black-box optimization of LLM outputs</a>.</div>
+            <div class="pillar-title">🔍 Privacy in AI Agents</div>
+            <div class="pillar-sub">What agents remember, infer, and reveal</div>
+            <div class="pillar-detail">Studying how sensitive information can surface in AI systems, from <a href="https://arxiv.org/abs/2610.24359">latent privacy risks across agent sessions</a> to <a href="https://arxiv.org/abs/2506.00759">cross-lingual privacy leakage in LLMs</a>.</div>
           </div>
         </div>
       </td>

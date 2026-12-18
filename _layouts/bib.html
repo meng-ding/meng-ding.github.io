@@ -144,7 +144,7 @@
 &nbsp;[<a href="{{ entry.website }}">website</a>]
 {%- endif %}
 {%- endif %}
-{%- if entry.topic or entry.summary %}
+{%- if entry.topic or entry.tags or entry.summary %}
 <div class="pub-description">
   {%- if entry.topic and page.hide_topic != true %}<span class="pub-topic pub-topic--outline">{{ entry.topic }}</span>{% endif %}
   {%- if page.venue_tags and entry.tags %}{% assign extra_tags = entry.tags | split: ";" %}{% for tag in extra_tags %}<span class="pub-topic pub-topic--outline">{{ tag | strip }}</span>{% endfor %}{% endif %}

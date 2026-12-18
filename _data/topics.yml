@@ -1,4 +1,4 @@
 # The three research directions. `key` must match the `topic` field in papers.bib.
 - key: "Theoretical Foundations"
 - key: "Privacy-Preserving Learning"
-- key: "Attribution & Privacy in LLM Agents"
+- key: "Privacy in AI Agents"
