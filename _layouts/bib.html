@@ -3,22 +3,18 @@
 {%- comment -%} Plain-list publication entry {%- endcomment -%}
 {%- if page.venue_tags -%}
   {%- assign venue_full = "" -%}
-  {%- if entry.manuscript and entry.abbr == nil -%}
-    {%- assign venue = "Preprint" -%}
-  {%- else -%}
-    {%- assign venue = entry.abbr | default: "" -%}
-    {%- if page.venue_year and venue != "" -%}{%- assign venue = venue | append: " " | append: entry.year -%}{%- endif -%}
-    {%- if entry.booktitle contains "Findings" -%}{%- assign venue = venue | append: " (Findings)" -%}{%- endif -%}
-    {%- if entry.booktitle -%}
-      {%- assign venue_full = entry.booktitle | split: " (" | first -%}
-    {%- elsif entry.journal -%}
-      {%- assign venue_full = entry.journal -%}
-    {%- elsif entry.howpublished -%}
-      {%- assign venue_full = entry.howpublished | split: " (" | first -%}
-    {%- endif -%}
+  {%- assign venue = entry.abbr | default: "" -%}
+  {%- if page.venue_year and venue != "" -%}{%- assign venue = venue | append: " " | append: entry.year -%}{%- endif -%}
+  {%- if entry.booktitle contains "Findings" -%}{%- assign venue = venue | append: " (Findings)" -%}{%- endif -%}
+  {%- if entry.booktitle -%}
+    {%- assign venue_full = entry.booktitle | split: " (" | first -%}
+  {%- elsif entry.journal -%}
+    {%- assign venue_full = entry.journal -%}
+  {%- elsif entry.howpublished -%}
+    {%- assign venue_full = entry.howpublished | split: " (" | first -%}
   {%- endif -%}
   {%- if entry.note == "Poster" -%}{%- assign venue = venue | append: " (Poster)" -%}{%- endif -%}
-  {%- if venue_full == "" and venue != "Preprint" -%}{%- assign venue_full = venue -%}{%- endif -%}
+  {%- if venue_full == "" -%}{%- assign venue_full = venue -%}{%- endif -%}
 {%- endif %}
 {% if page.venue_tags and venue != "" %}<span class="pub-venue">{{ venue }}</span> {% endif %}<strong id="{{ entry.key }}"{% if page.venue_tags %} data-tags="{{ entry.topic | escape }}{% if entry.tags %};{{ entry.tags | escape }}{% endif %}"{% endif %}>{{ entry.title }}</strong><br>{% if page.venue_tags %}<span class="pub-authors">{% endif %}
 {%- for author in entry.author_array -%}
@@ -52,7 +48,7 @@
 {%- endfor -%}{% if page.venue_tags %}</span>{% endif %}<br>
 {%- if page.venue_tags %}
 {%- if venue_full != "" -%}<span class="pub-venue-full">{{ venue_full }}{% if entry.venue_note %}; {{ entry.venue_note }}{% endif %}</span>{% endif %}
-{%- if entry.note and entry.note != "Poster" and entry.manuscript != "true" %} <span class="award-tag">{{ entry.note }}</span>{% endif %}
+{%- if entry.note and entry.note != "Poster" %} <span class="award-tag">{{ entry.note }}</span>{% endif %}
 {%- assign arxiv_pdf_url = entry.arxiv | prepend: 'https://arxiv.org/pdf/' -%}
 {%- assign pdf_url = "" -%}
 {%- unless entry.pdf == arxiv_pdf_url -%}
@@ -84,9 +80,7 @@
 {%- endcapture %}
 {%- if links != "" %}<span class="pub-links">{{ links }}</span>{% endif %}
 {%- else %}
-{%- if entry.manuscript -%}
-<em>Manuscript</em>
-{%- elsif entry.abbr -%}
+{%- if entry.abbr -%}
 <em>{{ entry.abbr }} {{ entry.year }}{% if entry.booktitle contains "Findings" %} (Findings){% endif %}</em>
 {%- elsif entry.type == "article" -%}
 <em>{{ entry.journal }}, {{ entry.year }}</em>
@@ -94,7 +88,7 @@
 <em>{{ entry.booktitle }}, {{ entry.year }}</em>
 {%- endif -%}
 {%- if entry.note == "Poster" %} <em>(Poster)</em>{% endif %}
-{%- if entry.note and entry.note != "Poster" and entry.manuscript != "true" %} <span class="award-tag">{{ entry.note }}</span>{% endif %}
+{%- if entry.note and entry.note != "Poster" %} <span class="award-tag">{{ entry.note }}</span>{% endif %}
 {%- assign arxiv_pdf_url = entry.arxiv | prepend: 'https://arxiv.org/pdf/' -%}
 {%- unless entry.pdf == arxiv_pdf_url %}
 {%- if entry.pdf %}

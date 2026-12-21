@@ -27,11 +27,9 @@ redirect_from:
         <p class="pub-legend">* indicates equal contribution, &dagger; indicates corresponding author, and <u>underlined</u> names indicate students I (co-)supervised.</p>
 
         <div class="pub-list">
-        <h3 class="section-year">Preprints</h3>
-        {% bibliography -f {{ site.scholar.bibliography }} -q @*[manuscript=true] %}
         {%- for y in page.years %}
         <h3 class="section-year">{{ y }}</h3>
-        {% bibliography -f {{ site.scholar.bibliography }} -q @*[year={{y}}&&manuscript!=true] %}
+        {% bibliography -f {{ site.scholar.bibliography }} -q @*[year={{y}}] %}
         {%- endfor %}
         </div>
       </td>
