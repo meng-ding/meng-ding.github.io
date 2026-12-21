@@ -1,12 +1,5 @@
 {%- assign home = '/' | relative_url -%}
 {%- if page.url == "/" -%}{%- assign home = "" -%}{%- endif -%}
-<div class="nav-menu">
-  <a href="{{ home }}#about">About</a>
-  <a {% if page.url contains "/publications" %}class="active" {% endif %}href="{{ '/publications/' | relative_url }}">Publications</a>
-  <a href="{{ home }}#service">Service</a>
-  <a {% if page.url contains "/blog/" %}class="active" {% endif %}href="{{ '/blog/' | relative_url }}">Blog</a>
-</div>
-
 <div class="header-container">
   <div class="header-image">
     <a href="{{ '/images/meee.jpg' | relative_url }}"><img alt="Portrait of Meng Ding" src="{{ '/images/meee.jpg' | relative_url }}"></a>
@@ -22,4 +15,11 @@
       {%- if site.github_username and site.github_username != "" %} &nbsp;/&nbsp; <a href="https://github.com/{{ site.github_username }}">GitHub</a>{% endif %}
     </p>
   </div>
+</div>
+
+<div class="nav-menu">
+  <a href="{{ home }}#about">About</a>
+  <a {% if page.url contains "/publications" %}class="active" {% endif %}href="{{ '/publications/' | relative_url }}">Publications</a>
+  <a href="{{ home }}#service">Service</a>
+  <a {% if page.url contains "/blog/" %}class="active" {% endif %}href="{{ '/blog/' | relative_url }}">Blog</a>
 </div>

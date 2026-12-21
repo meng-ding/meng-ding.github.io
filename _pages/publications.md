@@ -16,17 +16,13 @@ redirect_from:
       <td class="section-cell">
         <h2>Publications</h2>
         <div class="pub-filters">
-          <div class="filter-row">
           <button type="button" class="section-chip is-active" data-filter="all">All</button>
           {%- for t in site.data.topics %}
           <button type="button" class="section-chip" data-filter="{{ t.key | escape }}">{{ t.key | escape }}</button>
           {%- endfor %}
-          </div>
-          <div class="filter-row filter-row--tags">
           {%- for tag in site.data.tags %}
           <button type="button" class="section-chip" data-filter="{{ tag | escape }}">{{ tag | escape }}</button>
           {%- endfor %}
-          </div>
         </div>
         <p class="pub-legend">* indicates equal contribution, &dagger; indicates corresponding author, and <u>underlined</u> names indicate students I (co-)supervised.</p>
 
