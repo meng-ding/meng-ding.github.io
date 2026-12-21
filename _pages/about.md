@@ -15,7 +15,7 @@ hide_topic: true
         <h2 id="about">About</h2>
         <p>I am an Assistant Professor in the Department of Computer Science at UMass Boston. I received my Ph.D. in Computer Science and Engineering from the State University of New York at Buffalo (UB).</p>
         <p>My research interests lie in trustworthy AI, particularly privacy, interpretability, and accountability. More specifically, I am interested in: 1) Theoretical foundations of machine learning; 2) Privacy-preserving machine learning; 3) More recently, privacy and attribution in LLM agents.</p>
-        <p><span class="highlight"><b>[Pinned]</b> I am always open to collaboration and looking for self-motivated students to work on research projects. If you are interested in student research projects, please fill out <a href="https://docs.google.com/forms/d/e/1FAIpQLSeJq5s0k9hq4JVzcSncTThK8tnairlgNBtb4XJMPyuEA-nZ8g/viewform?usp=dialog">this form</a> before reaching out. <b>Please do not email me directly without filling out the form first.</b></span></p>
+        <p class="pinned"><span class="highlight"><b>[Pinned]</b> I am always open to collaboration and looking for self-motivated students to work on research projects. If you are interested in student research projects, please fill out <a href="https://docs.google.com/forms/d/e/1FAIpQLSeJq5s0k9hq4JVzcSncTThK8tnairlgNBtb4XJMPyuEA-nZ8g/viewform?usp=dialog">this form</a> before reaching out. <b>Please do not email me directly without filling out the form first.</b></span></p>
       </td>
     </tr>
   </tbody>
@@ -31,17 +31,17 @@ hide_topic: true
 
         <div class="research-pillars">
           <div class="pillar pillar--discovery">
-            <div class="pillar-title">📐 Theoretical Foundations</div>
+            <div class="pillar-title">Theoretical Foundations</div>
             <div class="pillar-sub">How models learn, generalize, and forget</div>
             <div class="pillar-detail">Analyzing learning dynamics and generalization, from <a href="https://arxiv.org/abs/2604.19724">benign overfitting in adversarial training</a> to <a href="https://arxiv.org/abs/2405.17583">forgetting in continual learning</a>, alongside a geometric framework for <a href="https://openreview.net/forum?id=5sU32OCxgZ">test-time adaptation</a>.</div>
           </div>
           <div class="pillar pillar--mitigation">
-            <div class="pillar-title">🔒 Privacy-Preserving Learning</div>
+            <div class="pillar-title">Privacy-Preserving Learning</div>
             <div class="pillar-sub">Learning from data without exposing it</div>
             <div class="pillar-detail">Developing and analyzing differentially private methods for <a href="https://arxiv.org/abs/2503.06009">ReLU regression</a>, <a href="https://arxiv.org/abs/2310.07367">sparse linear regression</a>, and <a href="https://arxiv.org/abs/2502.17515">RLHF</a>, and studying <a href="https://arxiv.org/abs/2410.03833">machine unlearning</a>.</div>
           </div>
           <div class="pillar pillar--threat">
-            <div class="pillar-title">🔍 Privacy in AI Agents</div>
+            <div class="pillar-title">Privacy in AI Agents</div>
             <div class="pillar-sub">What agents remember, infer, and reveal</div>
             <div class="pillar-detail">Studying how sensitive information can surface in AI systems, from <a href="https://arxiv.org/abs/2610.24359">latent privacy risks across agent sessions</a> to <a href="https://arxiv.org/abs/2506.00759">cross-lingual privacy leakage in LLMs</a>.</div>
           </div>
@@ -61,18 +61,18 @@ hide_topic: true
         {% assign news_size = news | size %}
         <ul class="list-compact news-list">
           {% for item in news limit: 5 %}
-          <li><span class="news-date">{{ item.date | date: "[%Y.%m]" }}</span> {{ item.content | remove: '<p>' | remove: '</p>' | strip }}</li>
+          <li><span class="news-date">{{ item.date | date: "[%Y.%m]" }}</span> <span class="news-text">{{ item.content | remove: '<p>' | remove: '</p>' | strip }}</span></li>
           {% endfor %}
         </ul>
         {% if news_size > 5 %}
         <div id="hidden-news" class="is-hidden">
           <ul class="list-compact news-list">
             {% for item in news offset: 5 %}
-            <li><span class="news-date">{{ item.date | date: "[%Y.%m]" }}</span> {{ item.content | remove: '<p>' | remove: '</p>' | strip }}</li>
+            <li><span class="news-date">{{ item.date | date: "[%Y.%m]" }}</span> <span class="news-text">{{ item.content | remove: '<p>' | remove: '</p>' | strip }}</span></li>
             {% endfor %}
           </ul>
         </div>
-        <span class="news-toggle" onclick="toggleNews()">Show more news</span>
+        <button type="button" class="news-toggle" onclick="toggleNews()">Show more news</button>
         {% endif %}
       </td>
     </tr>
@@ -86,7 +86,7 @@ hide_topic: true
       <td class="section-cell">
         <div class="section-head">
           <h2 id="publications">Selected Publications</h2>
-          <a class="section-chip" href="{{ '/publications/' | relative_url }}">All publications &rarr;</a>
+          <a class="section-more" href="{{ '/publications/' | relative_url }}">All publications &rarr;</a>
         </div>
         <p class="pub-legend">* indicates equal contribution, &dagger; indicates corresponding author, and <u>underlined</u> names indicate students I (co-)supervised.</p>
         <div class="pub-annotated">
@@ -106,9 +106,9 @@ hide_topic: true
     <tr>
       <td class="section-cell">
         <h2 id="service">Service</h2>
-        <ul>
+        <ul class="service-list">
           {% for service in site.data.services %}
-          <li><b>{{ service.title }}</b>: {{ service.abbrs }}</li>
+          <li><b>{{ service.title }}<span class="colon">:</span></b> <span class="service-text">{{ service.abbrs }}</span></li>
           {% endfor %}
         </ul>
       </td>
@@ -122,7 +122,7 @@ hide_topic: true
     <tr>
       <td class="section-cell">
         <h2 id="talks">Invited Talks</h2>
-        <ul class="list-compact">
+        <ul class="talk-list">
           {% for talk in site.data.talks %}
           <li>{{ talk.text }}, {{ talk.year }}</li>
           {% endfor %}
@@ -131,3 +131,12 @@ hide_topic: true
     </tr>
   </tbody>
 </table>
+
+<script>
+/* Touch screens have no hover: tap a research direction to open or close its details. */
+document.querySelectorAll('.pillar').forEach(function (pillar) {
+  pillar.addEventListener('click', function (event) {
+    if (window.matchMedia('(hover: none)').matches && !event.target.closest('a')) pillar.classList.toggle('is-open');
+  });
+});
+</script>

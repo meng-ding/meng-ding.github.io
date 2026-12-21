@@ -16,7 +16,7 @@
   {%- if entry.note == "Poster" -%}{%- assign venue = venue | append: " (Poster)" -%}{%- endif -%}
   {%- if venue_full == "" -%}{%- assign venue_full = venue -%}{%- endif -%}
 {%- endif %}
-{% if page.venue_tags and venue != "" %}<span class="pub-venue">{{ venue }}</span> {% endif %}<strong id="{{ entry.key }}"{% if page.venue_tags %} data-tags="{{ entry.topic | escape }}{% if entry.tags %};{{ entry.tags | escape }}{% endif %}"{% endif %}>{{ entry.title }}</strong><br>{% if page.venue_tags %}<span class="pub-authors">{% endif %}
+{% if page.venue_tags and venue != "" %}<span class="pub-venue">{{ venue }}</span> {% endif %}<strong class="pub-title" id="{{ entry.key }}"{% if page.venue_tags %} data-tags="{{ entry.topic | escape }}{% if entry.tags %};{{ entry.tags | escape }}{% endif %}"{% endif %}>{{ entry.title }}</strong>{% if page.venue_tags %}<div class="pub-authors">{% else %}<br>{% endif %}
 {%- for author in entry.author_array -%}
   {%- assign author_is_self = false -%}
   {%- assign author_last_name = author.last | remove: "¶" | remove: "&" | remove: "*" | remove: "†" | remove: "^" -%}
@@ -45,7 +45,7 @@
   {%- else -%}
     {{ author_full }}{{ author_markers }}
   {%- endif -%}
-{%- endfor -%}{% if page.venue_tags %}</span>{% endif %}<br>
+{%- endfor -%}{% if page.venue_tags %}</div><div class="pub-meta">{% else %}<br>{% endif %}
 {%- if page.venue_tags %}
 {%- if venue_full != "" -%}<span class="pub-venue-full">{{ venue_full }}{% if entry.venue_note %}; {{ entry.venue_note }}{% endif %}</span>{% endif %}
 {%- if entry.note and entry.note != "Poster" %} <span class="award-tag">{{ entry.note }}</span>{% endif %}
@@ -78,7 +78,7 @@
   {%- if entry.blog %}{% include pub_link.html kind="blog" url=entry.blog label="Blog" %}{% endif %}
   {%- if entry.website %}{% include pub_link.html kind="link" url=entry.website label="Website" %}{% endif %}
 {%- endcapture %}
-{%- if links != "" %}<span class="pub-links">{{ links }}</span>{% endif %}
+{%- if links != "" %} <span class="pub-links">{{ links }}</span>{% endif %}</div>
 {%- else %}
 {%- if entry.abbr -%}
 <em>{{ entry.abbr }} {{ entry.year }}{% if entry.booktitle contains "Findings" %} (Findings){% endif %}</em>
@@ -139,9 +139,9 @@
 {%- endif %}
 {%- endif %}
 {%- if entry.topic or entry.tags or entry.summary %}
-<div class="pub-description">
-  {%- if entry.topic and page.hide_topic != true %}<span class="pub-topic pub-topic--outline">{{ entry.topic }}</span>{% endif %}
-  {%- if page.venue_tags and entry.tags %}{% assign extra_tags = entry.tags | split: ";" %}{% for tag in extra_tags %}<span class="pub-topic pub-topic--outline">{{ tag | strip }}</span>{% endfor %}{% endif %}
+<div class="pub-tags">
+  {%- if entry.topic and page.hide_topic != true %}<span class="pub-tag">{{ entry.topic }}</span>{% endif %}
+  {%- if page.venue_tags and entry.tags %}{% assign extra_tags = entry.tags | split: ";" %}{% for tag in extra_tags %}<span class="pub-tag">{{ tag | strip }}</span>{% endfor %}{% endif %}
   {% if entry.summary %}<span class="pub-summary">{{ entry.summary }}</span>{% endif %}
 </div>
 {%- endif %}
