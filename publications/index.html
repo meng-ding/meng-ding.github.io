@@ -66,7 +66,7 @@
 
 
   <link rel="shortcut icon" href="/images/caticon.png" type="image/png">
-  <link rel="stylesheet" type="text/css" href="/assets/css/barron.css?v=1797833169">
+  <link rel="stylesheet" type="text/css" href="/assets/css/barron.css?v=1797846202">
   
 </head>
 
@@ -76,7 +76,14 @@
       <tr class="page-row">
         <td class="page-cell">
 
-          <div class="header-container">
+          <div class="nav-menu">
+  <a href="/#about">About</a>
+  <a class="active" href="/publications/">Publications</a>
+  <a href="/#service">Service</a>
+  <a href="/blog/">Blog</a>
+</div>
+
+<div class="header-container">
   <div class="header-image">
     <a href="/images/meee.jpg"><img alt="Portrait of Meng Ding" src="/images/meee.jpg"></a>
   </div>
@@ -90,13 +97,6 @@
   </div>
 </div>
 
-<div class="nav-menu">
-  <a href="/#about">About</a>
-  <a class="active" href="/publications/">Publications</a>
-  <a href="/#service">Service</a>
-  <a href="/blog/">Blog</a>
-</div>
-
 
           <!-- Publications Section -->
 <table class="section-table section-table--spaced">
@@ -105,10 +105,13 @@
       <td class="section-cell">
         <h2>Publications</h2>
         <div class="pub-filters">
+          <div class="filter-row">
           <button type="button" class="section-chip is-active" data-filter="all">All</button>
           <button type="button" class="section-chip" data-filter="Theoretical Foundations">Theoretical Foundations</button>
           <button type="button" class="section-chip" data-filter="Privacy-Preserving Learning">Privacy-Preserving Learning</button>
           <button type="button" class="section-chip" data-filter="Privacy in AI Agents">Privacy in AI Agents</button>
+          </div>
+          <div class="filter-row filter-row--tags">
           <button type="button" class="section-chip" data-filter="Learning Theory">Learning Theory</button>
           <button type="button" class="section-chip" data-filter="Optimization">Optimization</button>
           <button type="button" class="section-chip" data-filter="Continual Learning">Continual Learning</button>
@@ -117,6 +120,7 @@
           <button type="button" class="section-chip" data-filter="LLM Privacy &amp; Safety">LLM Privacy &amp; Safety</button>
           <button type="button" class="section-chip" data-filter="Data Attribution">Data Attribution</button>
           <button type="button" class="section-chip" data-filter="LLM Agents">LLM Agents</button>
+          </div>
         </div>
         <p class="pub-legend">* indicates equal contribution, † indicates corresponding author, and <u>underlined</u> names indicate students I (co-)supervised.</p>
 
@@ -124,24 +128,33 @@
         <h3 class="section-year">2027</h3>
         <ol class="bibliography">
 <li>
-<span class="pub-venue">ICLR 2027</span> <strong id="du2027crossepisode" data-tags=";Data Attribution; LLM Agents">What Did the Agent Learn From? Cross-Episode Memory Attribution for Self-Improving Agents</strong><br><span class="pub-authors"><u class="author-student">Gaoyuan Du</u>, Bowei He, Haolun Wu, Rui Zhu, Xueping Li, <b class="author-self">Meng Ding</b></span><br><span class="pub-venue-full">International Conference on Learning Representations</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Data Attribution</span><span class="pub-topic pub-topic--outline">LLM Agents</span>
+<span class="pub-venue">ICLR 2027</span> <strong class="pub-title" id="du2027crossepisode" data-tags=";Data Attribution; LLM Agents">What Did the Agent Learn From? Cross-Episode Memory Attribution for Self-Improving Agents</strong><div class="pub-authors">
+<u class="author-student">Gaoyuan Du</u>, Bowei He, Haolun Wu, Rui Zhu, Xueping Li, <b class="author-self">Meng Ding</b>
+</div>
+<div class="pub-meta"><span class="pub-venue-full">International Conference on Learning Representations</span></div>
+<div class="pub-tags">
+<span class="pub-tag">Data Attribution</span><span class="pub-tag">LLM Agents</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">ICLR 2027</span> <strong id="li2027decentralized" data-tags="Theoretical Foundations;Learning Theory; Optimization">How Communication Shapes Convergence and Generalization in Decentralized Training: A Feature Learning Perspective</strong><br><span class="pub-authors"><u class="author-student">Guangyu Li</u>, <b class="author-self">Meng Ding*</b>, Youming Tao, Shaopeng Fu, Yi Chen, Di Wang</span><br><span class="pub-venue-full">International Conference on Learning Representations</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Theoretical Foundations</span><span class="pub-topic pub-topic--outline">Learning Theory</span><span class="pub-topic pub-topic--outline">Optimization</span>
+<span class="pub-venue">ICLR 2027</span> <strong class="pub-title" id="li2027decentralized" data-tags="Theoretical Foundations;Learning Theory; Optimization">How Communication Shapes Convergence and Generalization in Decentralized Training: A Feature Learning Perspective</strong><div class="pub-authors">
+<u class="author-student">Guangyu Li</u>, <b class="author-self">Meng Ding*</b>, Youming Tao, Shaopeng Fu, Yi Chen, Di Wang</div>
+<div class="pub-meta"><span class="pub-venue-full">International Conference on Learning Representations</span></div>
+<div class="pub-tags">
+<span class="pub-tag">Theoretical Foundations</span><span class="pub-tag">Learning Theory</span><span class="pub-tag">Optimization</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">ICLR 2027</span> <strong id="yang2027memjoin" data-tags="Privacy in AI Agents;LLM Agents; LLM Privacy &amp; Safety">Can Agents Keep Secrets They Were Never Told? Benchmarking Latent Privacy Risks Across Sessions with MemJoin</strong><br><span class="pub-authors"><u class="author-student">Qishun Yang</u>, Shu Yang, Difei Xu, Di Wang, <b class="author-self">Meng Ding</b></span><br><span class="pub-venue-full">International Conference on Learning Representations</span><span class="pub-links"><a class="plink plink--paper" href="https://arxiv.org/pdf/2610.24359" title="PDF" aria-label="PDF" rel="external nofollow noopener" target="_blank"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></a>
-</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Privacy in AI Agents</span><span class="pub-topic pub-topic--outline">LLM Agents</span><span class="pub-topic pub-topic--outline">LLM Privacy &amp; Safety</span>
+<span class="pub-venue">ICLR 2027</span> <strong class="pub-title" id="yang2027memjoin" data-tags="Privacy in AI Agents;LLM Agents; LLM Privacy &amp; Safety">Can Agents Keep Secrets They Were Never Told? Benchmarking Latent Privacy Risks Across Sessions with MemJoin</strong><div class="pub-authors">
+<u class="author-student">Qishun Yang</u>, Shu Yang, Difei Xu, Di Wang, <b class="author-self">Meng Ding</b>
+</div>
+<div class="pub-meta">
+<span class="pub-venue-full">International Conference on Learning Representations</span> <span class="pub-links"><a class="plink" href="https://arxiv.org/pdf/2610.24359" rel="external nofollow noopener" target="_blank">PDF</a></span>
+</div>
+<div class="pub-tags">
+<span class="pub-tag">Privacy in AI Agents</span><span class="pub-tag">LLM Agents</span><span class="pub-tag">LLM Privacy &amp; Safety</span>
   
 </div>
 </li>
@@ -149,83 +162,103 @@
         <h3 class="section-year">2026</h3>
         <ol class="bibliography">
 <li>
-<span class="pub-venue">NeurIPS 2026</span> <strong id="he2026mosaic" data-tags=";LLM Agents">MOSAIC: Scaling Long-Horizon Language Agents via Multi-Scale Adaptive Inference Control</strong><br><span class="pub-authors">Bowei He, <b class="author-self">Meng Ding</b>, Weixu Zhang, Xunzhuo Liu, Huamin Chen, Xue Liu</span><br><span class="pub-venue-full">The Conference on Neural Information Processing Systems</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">LLM Agents</span>
+<span class="pub-venue">NeurIPS 2026</span> <strong class="pub-title" id="he2026mosaic" data-tags=";LLM Agents">MOSAIC: Scaling Long-Horizon Language Agents via Multi-Scale Adaptive Inference Control</strong><div class="pub-authors">Bowei He, <b class="author-self">Meng Ding</b>, Weixu Zhang, Xunzhuo Liu, Huamin Chen, Xue Liu</div>
+<div class="pub-meta"><span class="pub-venue-full">The Conference on Neural Information Processing Systems</span></div>
+<div class="pub-tags">
+<span class="pub-tag">LLM Agents</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">NeurIPS 2026</span> <strong id="ding2026dpreward" data-tags="Privacy-Preserving Learning;Differential Privacy; Learning Theory">Differentially Private Sparse Reward Estimation with Preference Feedback</strong><br><span class="pub-authors"><b class="author-self">Meng Ding</b>, Mingxi Lei, Jie Zhang, Jinyan Liu, Di Wang</span><br><span class="pub-venue-full">The Conference on Neural Information Processing Systems; Short version accepted to TPDP 2026</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Privacy-Preserving Learning</span><span class="pub-topic pub-topic--outline">Differential Privacy</span><span class="pub-topic pub-topic--outline">Learning Theory</span>
+<span class="pub-venue">NeurIPS 2026</span> <strong class="pub-title" id="ding2026dpreward" data-tags="Privacy-Preserving Learning;Differential Privacy; Learning Theory">Differentially Private Sparse Reward Estimation with Preference Feedback</strong><div class="pub-authors">
+<b class="author-self">Meng Ding</b>, Mingxi Lei, Jie Zhang, Jinyan Liu, Di Wang</div>
+<div class="pub-meta"><span class="pub-venue-full">The Conference on Neural Information Processing Systems; Short version accepted to TPDP 2026</span></div>
+<div class="pub-tags">
+<span class="pub-tag">Privacy-Preserving Learning</span><span class="pub-tag">Differential Privacy</span><span class="pub-tag">Learning Theory</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">EMNLP 2026</span> <strong id="dong2026crosslingual" data-tags="Privacy in AI Agents;LLM Privacy &amp; Safety">Understanding and Mitigating Cross-lingual Privacy Leakage via Language-specific and Universal Privacy Neurons</strong><br><span class="pub-authors">Wenshuo Dong, Qingsong Yang, Shu Yang, Lijie Hu, <b class="author-self">Meng Ding</b>, Wanyu Lin, Tianhang Zheng, Di Wang</span><br><span class="pub-venue-full">Conference on Empirical Methods in Natural Language Processing</span><span class="pub-links"><a class="plink plink--paper" href="https://arxiv.org/pdf/2506.00759" title="PDF" aria-label="PDF" rel="external nofollow noopener" target="_blank"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></a>
-</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Privacy in AI Agents</span><span class="pub-topic pub-topic--outline">LLM Privacy &amp; Safety</span>
+<span class="pub-venue">EMNLP 2026</span> <strong class="pub-title" id="dong2026crosslingual" data-tags="Privacy in AI Agents;LLM Privacy &amp; Safety">Understanding and Mitigating Cross-lingual Privacy Leakage via Language-specific and Universal Privacy Neurons</strong><div class="pub-authors">Wenshuo Dong, Qingsong Yang, Shu Yang, Lijie Hu, <b class="author-self">Meng Ding</b>, Wanyu Lin, Tianhang Zheng, Di Wang</div>
+<div class="pub-meta">
+<span class="pub-venue-full">Conference on Empirical Methods in Natural Language Processing</span> <span class="pub-links"><a class="plink" href="https://arxiv.org/pdf/2506.00759" rel="external nofollow noopener" target="_blank">PDF</a></span>
+</div>
+<div class="pub-tags">
+<span class="pub-tag">Privacy in AI Agents</span><span class="pub-tag">LLM Privacy &amp; Safety</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">EMNLP 2026 (Findings)</span> <strong id="he2026scaffold" data-tags=";LLM Agents">SCAFFOLD: Self-Improving Web Agents via Recursive Parametric Skill Abstraction</strong><br><span class="pub-authors">Bowei He, Xiaokun Zhang, <b class="author-self">Meng Ding</b>, Xue Liu</span><br><span class="pub-venue-full">Findings of the Conference on Empirical Methods in Natural Language Processing</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">LLM Agents</span>
+<span class="pub-venue">EMNLP 2026 (Findings)</span> <strong class="pub-title" id="he2026scaffold" data-tags=";LLM Agents">SCAFFOLD: Self-Improving Web Agents via Recursive Parametric Skill Abstraction</strong><div class="pub-authors">Bowei He, Xiaokun Zhang, <b class="author-self">Meng Ding</b>, Xue Liu</div>
+<div class="pub-meta"><span class="pub-venue-full">Findings of the Conference on Empirical Methods in Natural Language Processing</span></div>
+<div class="pub-tags">
+<span class="pub-tag">LLM Agents</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">ICML 2026</span> <strong id="zhang2026benign" data-tags="Theoretical Foundations;Learning Theory">Benign Overfitting in Adversarial Training of Transformer in Vision</strong><br><span class="pub-authors"><u class="author-student">Jiaming Zhang</u>*, <b class="author-self">Meng Ding*</b>, Shaopeng Fu, Jingfeng Zhang, Di Wang</span><br><span class="pub-venue-full">International Conference on Machine Learning</span><span class="pub-links"><a class="plink plink--paper" href="https://arxiv.org/pdf/2604.19724" title="PDF" aria-label="PDF" rel="external nofollow noopener" target="_blank"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></a>
-</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Theoretical Foundations</span><span class="pub-topic pub-topic--outline">Learning Theory</span>
+<span class="pub-venue">ICML 2026</span> <strong class="pub-title" id="zhang2026benign" data-tags="Theoretical Foundations;Learning Theory">Benign Overfitting in Adversarial Training of Transformer in Vision</strong><div class="pub-authors">
+<u class="author-student">Jiaming Zhang</u>*, <b class="author-self">Meng Ding*</b>, Shaopeng Fu, Jingfeng Zhang, Di Wang</div>
+<div class="pub-meta">
+<span class="pub-venue-full">International Conference on Machine Learning</span> <span class="pub-links"><a class="plink" href="https://arxiv.org/pdf/2604.19724" rel="external nofollow noopener" target="_blank">PDF</a></span>
+</div>
+<div class="pub-tags">
+<span class="pub-tag">Theoretical Foundations</span><span class="pub-tag">Learning Theory</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">ICML 2026</span> <strong id="li2026iccl" data-tags="Theoretical Foundations;Learning Theory; Continual Learning">Understanding Generalization and Forgetting in In-Context Continual Learning</strong><br><span class="pub-authors"><u class="author-student">Guangyu Li</u>, <b class="author-self">Meng Ding</b>, Lijie Hu</span><br><span class="pub-venue-full">International Conference on Machine Learning</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Theoretical Foundations</span><span class="pub-topic pub-topic--outline">Learning Theory</span><span class="pub-topic pub-topic--outline">Continual Learning</span>
+<span class="pub-venue">ICML 2026</span> <strong class="pub-title" id="li2026iccl" data-tags="Theoretical Foundations;Learning Theory; Continual Learning">Understanding Generalization and Forgetting in In-Context Continual Learning</strong><div class="pub-authors">
+<u class="author-student">Guangyu Li</u>, <b class="author-self">Meng Ding</b>, Lijie Hu</div>
+<div class="pub-meta"><span class="pub-venue-full">International Conference on Machine Learning</span></div>
+<div class="pub-tags">
+<span class="pub-tag">Theoretical Foundations</span><span class="pub-tag">Learning Theory</span><span class="pub-tag">Continual Learning</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">ICML 2026</span> <strong id="xu2026minimax" data-tags="Privacy-Preserving Learning;Differential Privacy; Optimization">Finding Differentially Private Second-Order Stationary Points in Stochastic Minimax Optimization</strong><br><span class="pub-authors">Difei Xu, Youming Tao, <b class="author-self">Meng Ding</b>, Chenglin Fan, Di Wang</span><br><span class="pub-venue-full">International Conference on Machine Learning</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Privacy-Preserving Learning</span><span class="pub-topic pub-topic--outline">Differential Privacy</span><span class="pub-topic pub-topic--outline">Optimization</span>
+<span class="pub-venue">ICML 2026</span> <strong class="pub-title" id="xu2026minimax" data-tags="Privacy-Preserving Learning;Differential Privacy; Optimization">Finding Differentially Private Second-Order Stationary Points in Stochastic Minimax Optimization</strong><div class="pub-authors">Difei Xu, Youming Tao, <b class="author-self">Meng Ding</b>, Chenglin Fan, Di Wang</div>
+<div class="pub-meta"><span class="pub-venue-full">International Conference on Machine Learning</span></div>
+<div class="pub-tags">
+<span class="pub-tag">Privacy-Preserving Learning</span><span class="pub-tag">Differential Privacy</span><span class="pub-tag">Optimization</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">ICML 2026</span> <strong id="ding2026feature" data-tags="Privacy-Preserving Learning;Differential Privacy; Learning Theory">Understanding Private Learning From Feature Perspective</strong><br><span class="pub-authors"><b class="author-self">Meng Ding</b>, Mingxi Lei, Shaopeng Fu, Di Wang, Jinhui Xu</span><br><span class="pub-venue-full">International Conference on Machine Learning; Short version accepted to TPDP 2025</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Privacy-Preserving Learning</span><span class="pub-topic pub-topic--outline">Differential Privacy</span><span class="pub-topic pub-topic--outline">Learning Theory</span>
+<span class="pub-venue">ICML 2026</span> <strong class="pub-title" id="ding2026feature" data-tags="Privacy-Preserving Learning;Differential Privacy; Learning Theory">Understanding Private Learning From Feature Perspective</strong><div class="pub-authors">
+<b class="author-self">Meng Ding</b>, Mingxi Lei, Shaopeng Fu, Di Wang, Jinhui Xu</div>
+<div class="pub-meta"><span class="pub-venue-full">International Conference on Machine Learning; Short version accepted to TPDP 2025</span></div>
+<div class="pub-tags">
+<span class="pub-tag">Privacy-Preserving Learning</span><span class="pub-tag">Differential Privacy</span><span class="pub-tag">Learning Theory</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">ICLR Workshop 2026</span> <strong id="zhang2026blackbox" data-tags=";LLM Privacy &amp; Safety; Optimization">Black-box Optimization of LLM Outputs by Asking for Directions</strong><br><span class="pub-authors">Jie Zhang, <b class="author-self">Meng Ding</b>, Yang Liu, Jue Hong, Florian Tramèr</span><br><span class="pub-venue-full">ICLR Trustworthy AI Workshop</span> <span class="award-tag">Oral</span><span class="pub-links"><a class="plink plink--paper" href="https://arxiv.org/pdf/2510.16794" title="PDF" aria-label="PDF" rel="external nofollow noopener" target="_blank"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></a>
-</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">LLM Privacy &amp; Safety</span><span class="pub-topic pub-topic--outline">Optimization</span>
+<span class="pub-venue">ICLR Workshop 2026</span> <strong class="pub-title" id="zhang2026blackbox" data-tags=";LLM Privacy &amp; Safety; Optimization">Black-box Optimization of LLM Outputs by Asking for Directions</strong><div class="pub-authors">Jie Zhang, <b class="author-self">Meng Ding</b>, Yang Liu, Jue Hong, Florian Tramèr</div>
+<div class="pub-meta">
+<span class="pub-venue-full">ICLR Trustworthy AI Workshop</span> <span class="award-tag">Oral</span> <span class="pub-links"><a class="plink" href="https://arxiv.org/pdf/2510.16794" rel="external nofollow noopener" target="_blank">PDF</a></span>
+</div>
+<div class="pub-tags">
+<span class="pub-tag">LLM Privacy &amp; Safety</span><span class="pub-tag">Optimization</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">ICLR 2026</span> <strong id="ren2026influence" data-tags=";Data Attribution">Evaluating Data Influence in Meta Learning</strong><br><span class="pub-authors">Chenyang Ren, Huanyi Xie, Shu Yang, <b class="author-self">Meng Ding</b>, Lijie Hu, Di Wang</span><br><span class="pub-venue-full">International Conference on Learning Representations</span><span class="pub-links"><a class="plink plink--paper" href="https://arxiv.org/pdf/2501.15963" title="PDF" aria-label="PDF" rel="external nofollow noopener" target="_blank"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></a>
-</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Data Attribution</span>
+<span class="pub-venue">ICLR 2026</span> <strong class="pub-title" id="ren2026influence" data-tags=";Data Attribution">Evaluating Data Influence in Meta Learning</strong><div class="pub-authors">Chenyang Ren, Huanyi Xie, Shu Yang, <b class="author-self">Meng Ding</b>, Lijie Hu, Di Wang</div>
+<div class="pub-meta">
+<span class="pub-venue-full">International Conference on Learning Representations</span> <span class="pub-links"><a class="plink" href="https://arxiv.org/pdf/2501.15963" rel="external nofollow noopener" target="_blank">PDF</a></span>
+</div>
+<div class="pub-tags">
+<span class="pub-tag">Data Attribution</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">AISTATS 2026</span> <strong id="ding2026replay" data-tags="Theoretical Foundations;Learning Theory; Continual Learning">Provable Effects of Data Replay in Continual Learning: A Feature Learning Perspective</strong><br><span class="pub-authors"><b class="author-self">Meng Ding</b>, Jinhui Xu, Kaiyi Ji</span><br><span class="pub-venue-full">International Conference on Artificial Intelligence and Statistics</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Theoretical Foundations</span><span class="pub-topic pub-topic--outline">Learning Theory</span><span class="pub-topic pub-topic--outline">Continual Learning</span>
+<span class="pub-venue">AISTATS 2026</span> <strong class="pub-title" id="ding2026replay" data-tags="Theoretical Foundations;Learning Theory; Continual Learning">Provable Effects of Data Replay in Continual Learning: A Feature Learning Perspective</strong><div class="pub-authors">
+<b class="author-self">Meng Ding</b>, Jinhui Xu, Kaiyi Ji</div>
+<div class="pub-meta"><span class="pub-venue-full">International Conference on Artificial Intelligence and Statistics</span></div>
+<div class="pub-tags">
+<span class="pub-tag">Theoretical Foundations</span><span class="pub-tag">Learning Theory</span><span class="pub-tag">Continual Learning</span>
   
 </div>
 </li>
@@ -233,41 +266,54 @@
         <h3 class="section-year">2025</h3>
         <ol class="bibliography">
 <li>
-<span class="pub-venue">TMLR 2025</span> <strong id="ding2025unlearning" data-tags="Privacy-Preserving Learning;Unlearning; Learning Theory">Understanding Fine-tuning in Approximate Unlearning: A Theoretical Perspective</strong><br><span class="pub-authors"><b class="author-self">Meng Ding</b>, Rohan Sharma, Changyou Chen, Jinhui Xu, Kaiyi Ji</span><br><span class="pub-venue-full">Transactions on Machine Learning Research</span><span class="pub-links"><a class="plink plink--paper" href="https://arxiv.org/pdf/2410.03833" title="PDF" aria-label="PDF" rel="external nofollow noopener" target="_blank"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></a>
-</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Privacy-Preserving Learning</span><span class="pub-topic pub-topic--outline">Unlearning</span><span class="pub-topic pub-topic--outline">Learning Theory</span>
+<span class="pub-venue">TMLR 2025</span> <strong class="pub-title" id="ding2025unlearning" data-tags="Privacy-Preserving Learning;Unlearning; Learning Theory">Understanding Fine-tuning in Approximate Unlearning: A Theoretical Perspective</strong><div class="pub-authors">
+<b class="author-self">Meng Ding</b>, Rohan Sharma, Changyou Chen, Jinhui Xu, Kaiyi Ji</div>
+<div class="pub-meta">
+<span class="pub-venue-full">Transactions on Machine Learning Research</span> <span class="pub-links"><a class="plink" href="https://arxiv.org/pdf/2410.03833" rel="external nofollow noopener" target="_blank">PDF</a></span>
+</div>
+<div class="pub-tags">
+<span class="pub-tag">Privacy-Preserving Learning</span><span class="pub-tag">Unlearning</span><span class="pub-tag">Learning Theory</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">CoLM 2025</span> <strong id="zhang2025rlhf" data-tags="Privacy-Preserving Learning;Differential Privacy">Towards User-level Private Reinforcement Learning with Human Feedback</strong><br><span class="pub-authors"><u class="author-student">Jiaming Zhang</u>, Mingxi Lei, <b class="author-self">Meng Ding</b>, Mengdi Li, Zihang Xiang, Difei Xu, Jinhui Xu, Di Wang</span><br><span class="pub-venue-full">Conference on Language Modeling</span><span class="pub-links"><a class="plink plink--paper" href="https://arxiv.org/pdf/2502.17515" title="PDF" aria-label="PDF" rel="external nofollow noopener" target="_blank"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></a>
-</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Privacy-Preserving Learning</span><span class="pub-topic pub-topic--outline">Differential Privacy</span>
+<span class="pub-venue">CoLM 2025</span> <strong class="pub-title" id="zhang2025rlhf" data-tags="Privacy-Preserving Learning;Differential Privacy">Towards User-level Private Reinforcement Learning with Human Feedback</strong><div class="pub-authors">
+<u class="author-student">Jiaming Zhang</u>, Mingxi Lei, <b class="author-self">Meng Ding</b>, Mengdi Li, Zihang Xiang, Difei Xu, Jinhui Xu, Di Wang</div>
+<div class="pub-meta">
+<span class="pub-venue-full">Conference on Language Modeling</span> <span class="pub-links"><a class="plink" href="https://arxiv.org/pdf/2502.17515" rel="external nofollow noopener" target="_blank">PDF</a></span>
+</div>
+<div class="pub-tags">
+<span class="pub-tag">Privacy-Preserving Learning</span><span class="pub-tag">Differential Privacy</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">UAI 2025</span> <strong id="ding2025relu" data-tags="Privacy-Preserving Learning;Differential Privacy; Learning Theory">(Nearly) Optimal Private ReLU Regression</strong><br><span class="pub-authors"><b class="author-self">Meng Ding</b>, Mingxi Lei, Shaowei Wang, Tianhang Zheng, Di Wang, Jinhui Xu</span><br><span class="pub-venue-full">Conference on Uncertainty in Artificial Intelligence</span><span class="pub-links"><a class="plink plink--paper" href="https://arxiv.org/pdf/2503.06009" title="PDF" aria-label="PDF" rel="external nofollow noopener" target="_blank"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></a>
-</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Privacy-Preserving Learning</span><span class="pub-topic pub-topic--outline">Differential Privacy</span><span class="pub-topic pub-topic--outline">Learning Theory</span>
+<span class="pub-venue">UAI 2025</span> <strong class="pub-title" id="ding2025relu" data-tags="Privacy-Preserving Learning;Differential Privacy; Learning Theory">(Nearly) Optimal Private ReLU Regression</strong><div class="pub-authors">
+<b class="author-self">Meng Ding</b>, Mingxi Lei, Shaowei Wang, Tianhang Zheng, Di Wang, Jinhui Xu</div>
+<div class="pub-meta">
+<span class="pub-venue-full">Conference on Uncertainty in Artificial Intelligence</span> <span class="pub-links"><a class="plink" href="https://arxiv.org/pdf/2503.06009" rel="external nofollow noopener" target="_blank">PDF</a></span>
+</div>
+<div class="pub-tags">
+<span class="pub-tag">Privacy-Preserving Learning</span><span class="pub-tag">Differential Privacy</span><span class="pub-tag">Learning Theory</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">ICLR 2025</span> <strong id="lei2025ttvd" data-tags="Theoretical Foundations;Continual Learning">TTVD: Towards a Geometric Framework for Test-Time Adaptation Based on Voronoi Diagram</strong><br><span class="pub-authors">Mingxi Lei, Chunwei Ma, <b class="author-self">Meng Ding</b>, Yufan Zhou, Ziyun Huang, Jinhui Xu</span><br><span class="pub-venue-full">International Conference on Learning Representations</span><span class="pub-links"><a class="plink plink--link" href="https://openreview.net/forum?id=5sU32OCxgZ" title="Link" aria-label="Link" rel="external nofollow noopener" target="_blank"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"></path><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"></path></svg></a>
-</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Theoretical Foundations</span><span class="pub-topic pub-topic--outline">Continual Learning</span>
+<span class="pub-venue">ICLR 2025</span> <strong class="pub-title" id="lei2025ttvd" data-tags="Theoretical Foundations;Continual Learning">TTVD: Towards a Geometric Framework for Test-Time Adaptation Based on Voronoi Diagram</strong><div class="pub-authors">Mingxi Lei, Chunwei Ma, <b class="author-self">Meng Ding</b>, Yufan Zhou, Ziyun Huang, Jinhui Xu</div>
+<div class="pub-meta">
+<span class="pub-venue-full">International Conference on Learning Representations</span> <span class="pub-links"><a class="plink" href="https://openreview.net/forum?id=5sU32OCxgZ" rel="external nofollow noopener" target="_blank">Link</a></span>
+</div>
+<div class="pub-tags">
+<span class="pub-tag">Theoretical Foundations</span><span class="pub-tag">Continual Learning</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">AAAI 2025</span> <strong id="zhang2025minimax" data-tags="Privacy-Preserving Learning;Differential Privacy; Optimization">Improved Rates of Differentially Private Nonconvex-Strongly-Concave Minimax Optimization</strong><br><span class="pub-authors"><u class="author-student">Ruijia Zhang</u>, Mingxi Lei, <b class="author-self">Meng Ding</b>, Jinhui Xu, Di Wang</span><br><span class="pub-venue-full">AAAI Conference on Artificial Intelligence</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Privacy-Preserving Learning</span><span class="pub-topic pub-topic--outline">Differential Privacy</span><span class="pub-topic pub-topic--outline">Optimization</span>
+<span class="pub-venue">AAAI 2025</span> <strong class="pub-title" id="zhang2025minimax" data-tags="Privacy-Preserving Learning;Differential Privacy; Optimization">Improved Rates of Differentially Private Nonconvex-Strongly-Concave Minimax Optimization</strong><div class="pub-authors">
+<u class="author-student">Ruijia Zhang</u>, Mingxi Lei, <b class="author-self">Meng Ding</b>, Jinhui Xu, Di Wang</div>
+<div class="pub-meta"><span class="pub-venue-full">AAAI Conference on Artificial Intelligence</span></div>
+<div class="pub-tags">
+<span class="pub-tag">Privacy-Preserving Learning</span><span class="pub-tag">Differential Privacy</span><span class="pub-tag">Optimization</span>
   
 </div>
 </li>
@@ -275,34 +321,44 @@
         <h3 class="section-year">2024</h3>
         <ol class="bibliography">
 <li>
-<span class="pub-venue">NeurIPS 2024</span> <strong id="ding2024relu" data-tags="Privacy-Preserving Learning;Differential Privacy; Learning Theory">Revisiting Differentially Private (Overparameterized) ReLU Regression</strong><br><span class="pub-authors"><b class="author-self">Meng Ding</b>, Mingxi Lei, Liyang Zhu, Shaowei Wang, Di Wang, Jinhui Xu</span><br><span class="pub-venue-full">The Conference on Neural Information Processing Systems</span><span class="pub-links"><a class="plink plink--paper" href="https://proceedings.neurips.cc/paper_files/paper/2024/file/6454dcd80b5373daaa97e53ce32c78a1-Paper-Conference.pdf" title="PDF" aria-label="PDF" rel="external nofollow noopener" target="_blank"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></a>
-</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Privacy-Preserving Learning</span><span class="pub-topic pub-topic--outline">Differential Privacy</span><span class="pub-topic pub-topic--outline">Learning Theory</span>
+<span class="pub-venue">NeurIPS 2024</span> <strong class="pub-title" id="ding2024relu" data-tags="Privacy-Preserving Learning;Differential Privacy; Learning Theory">Revisiting Differentially Private (Overparameterized) ReLU Regression</strong><div class="pub-authors">
+<b class="author-self">Meng Ding</b>, Mingxi Lei, Liyang Zhu, Shaowei Wang, Di Wang, Jinhui Xu</div>
+<div class="pub-meta">
+<span class="pub-venue-full">The Conference on Neural Information Processing Systems</span> <span class="pub-links"><a class="plink" href="https://proceedings.neurips.cc/paper_files/paper/2024/file/6454dcd80b5373daaa97e53ce32c78a1-Paper-Conference.pdf" rel="external nofollow noopener" target="_blank">PDF</a></span>
+</div>
+<div class="pub-tags">
+<span class="pub-tag">Privacy-Preserving Learning</span><span class="pub-tag">Differential Privacy</span><span class="pub-tag">Learning Theory</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">NeurIPS 2024</span> <strong id="zhu2024truthful" data-tags="Privacy-Preserving Learning;Differential Privacy">Truthful High Dimensional Sparse Linear Regression</strong><br><span class="pub-authors">Liyang Zhu, Amina Manseur, <b class="author-self">Meng Ding</b>, Jinyan Liu, Jinhui Xu, Di Wang</span><br><span class="pub-venue-full">The Conference on Neural Information Processing Systems</span><span class="pub-links"><a class="plink plink--paper" href="https://arxiv.org/pdf/2410.13046" title="PDF" aria-label="PDF" rel="external nofollow noopener" target="_blank"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></a>
-</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Privacy-Preserving Learning</span><span class="pub-topic pub-topic--outline">Differential Privacy</span>
+<span class="pub-venue">NeurIPS 2024</span> <strong class="pub-title" id="zhu2024truthful" data-tags="Privacy-Preserving Learning;Differential Privacy">Truthful High Dimensional Sparse Linear Regression</strong><div class="pub-authors">Liyang Zhu, Amina Manseur, <b class="author-self">Meng Ding</b>, Jinyan Liu, Jinhui Xu, Di Wang</div>
+<div class="pub-meta">
+<span class="pub-venue-full">The Conference on Neural Information Processing Systems</span> <span class="pub-links"><a class="plink" href="https://arxiv.org/pdf/2410.13046" rel="external nofollow noopener" target="_blank">PDF</a></span>
+</div>
+<div class="pub-tags">
+<span class="pub-tag">Privacy-Preserving Learning</span><span class="pub-tag">Differential Privacy</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">ICML 2024</span> <strong id="ding2024forgetting" data-tags="Theoretical Foundations;Learning Theory; Continual Learning">Understanding Forgetting in Continual Learning in Linear Regression</strong><br><span class="pub-authors"><b class="author-self">Meng Ding</b>, Kaiyi Ji, Di Wang, Jinhui Xu</span><br><span class="pub-venue-full">International Conference on Machine Learning</span><span class="pub-links"><a class="plink plink--paper" href="https://arxiv.org/pdf/2405.17583" title="PDF" aria-label="PDF" rel="external nofollow noopener" target="_blank"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></a>
-</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Theoretical Foundations</span><span class="pub-topic pub-topic--outline">Learning Theory</span><span class="pub-topic pub-topic--outline">Continual Learning</span>
+<span class="pub-venue">ICML 2024</span> <strong class="pub-title" id="ding2024forgetting" data-tags="Theoretical Foundations;Learning Theory; Continual Learning">Understanding Forgetting in Continual Learning in Linear Regression</strong><div class="pub-authors">
+<b class="author-self">Meng Ding</b>, Kaiyi Ji, Di Wang, Jinhui Xu</div>
+<div class="pub-meta">
+<span class="pub-venue-full">International Conference on Machine Learning</span> <span class="pub-links"><a class="plink" href="https://arxiv.org/pdf/2405.17583" rel="external nofollow noopener" target="_blank">PDF</a></span>
+</div>
+<div class="pub-tags">
+<span class="pub-tag">Theoretical Foundations</span><span class="pub-tag">Learning Theory</span><span class="pub-tag">Continual Learning</span>
   
 </div>
 </li>
 <li>
-<span class="pub-venue">ICLR 2024</span> <strong id="zhu2024ldp" data-tags="Privacy-Preserving Learning;Differential Privacy; Learning Theory">Improved Analysis of Sparse Linear Regression in Local Differential Privacy Model</strong><br><span class="pub-authors">Liyang Zhu*, <b class="author-self">Meng Ding*</b>, Vaneet Aggarwal, Jinhui Xu, Di Wang</span><br><span class="pub-venue-full">International Conference on Learning Representations</span><span class="pub-links"><a class="plink plink--paper" href="https://arxiv.org/pdf/2310.07367" title="PDF" aria-label="PDF" rel="external nofollow noopener" target="_blank"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></a>
-</span>
-<div class="pub-description">
-<span class="pub-topic pub-topic--outline">Privacy-Preserving Learning</span><span class="pub-topic pub-topic--outline">Differential Privacy</span><span class="pub-topic pub-topic--outline">Learning Theory</span>
+<span class="pub-venue">ICLR 2024</span> <strong class="pub-title" id="zhu2024ldp" data-tags="Privacy-Preserving Learning;Differential Privacy; Learning Theory">Improved Analysis of Sparse Linear Regression in Local Differential Privacy Model</strong><div class="pub-authors">Liyang Zhu*, <b class="author-self">Meng Ding*</b>, Vaneet Aggarwal, Jinhui Xu, Di Wang</div>
+<div class="pub-meta">
+<span class="pub-venue-full">International Conference on Learning Representations</span> <span class="pub-links"><a class="plink" href="https://arxiv.org/pdf/2310.07367" rel="external nofollow noopener" target="_blank">PDF</a></span>
+</div>
+<div class="pub-tags">
+<span class="pub-tag">Privacy-Preserving Learning</span><span class="pub-tag">Differential Privacy</span><span class="pub-tag">Learning Theory</span>
   
 </div>
 </li>
