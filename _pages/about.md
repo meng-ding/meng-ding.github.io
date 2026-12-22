@@ -147,6 +147,10 @@ hide_topic: true
             <img class="support-logo" src="{{ '/assets/img/support/lambda.svg' | relative_url }}" alt="Lambda logo">
             <span class="support-caption">Lambda</span>
           </a>
+          <a class="support-item" href="https://www.umb.edu/" target="_blank" rel="noopener">
+            <img class="support-logo" src="{{ '/assets/img/support/umass-boston.svg' | relative_url }}" alt="UMass Boston logo">
+            <span class="support-caption">UMass Boston</span>
+          </a>
         </div>
       </td>
     </tr>
