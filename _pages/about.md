@@ -116,6 +116,27 @@ hide_topic: true
   </tbody>
 </table>
 
+<!-- Research Support Section -->
+<table class="section-table">
+  <tbody>
+    <tr>
+      <td class="section-cell">
+        <h2 id="support">Research Support</h2>
+        <div class="support-grid">
+          <a class="support-item" href="https://access-ci.org/" target="_blank" rel="noopener">
+            <img class="support-logo" src="{{ '/assets/img/support/access-ci.svg' | relative_url }}" alt="NSF ACCESS logo">
+            <span class="support-caption">NSF ACCESS</span>
+          </a>
+          <a class="support-item" href="https://lambda.ai/" target="_blank" rel="noopener">
+            <img class="support-logo" src="{{ '/assets/img/support/lambda.svg' | relative_url }}" alt="Lambda logo">
+            <span class="support-caption">Lambda</span>
+          </a>
+        </div>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 <!-- Invited Talks Section -->
 <table class="section-table">
   <tbody>

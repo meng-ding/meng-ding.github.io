@@ -903,3 +903,56 @@ sup.cite-marker a {
 .pub-authors u.author-student {
   font-weight: inherit;
 }
+
+/* Research Support */
+.support-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 28px 56px;
+  margin: 18px 0 6px;
+}
+
+.support-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 200px;
+  max-width: 100%;
+  text-decoration: none;
+}
+
+.support-logo {
+  display: block;
+  width: 200px;
+  height: 56px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.support-caption {
+  margin-top: 10px;
+  color: var(--text-muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+.support-item:hover .support-caption {
+  color: var(--link);
+}
+
+@media (max-width: 600px) {
+  .support-grid {
+    gap: 24px 28px;
+  }
+
+  .support-item,
+  .support-logo {
+    width: 140px;
+  }
+
+  .support-logo {
+    height: 44px;
+  }
+}
