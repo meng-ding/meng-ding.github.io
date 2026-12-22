@@ -116,6 +116,22 @@ hide_topic: true
   </tbody>
 </table>
 
+<!-- Invited Talks Section -->
+<table class="section-table">
+  <tbody>
+    <tr>
+      <td class="section-cell">
+        <h2 id="talks">Invited Talks</h2>
+        <ul class="list-compact">
+          {% for talk in site.data.talks %}
+          <li>{{ talk.text }}, {{ talk.year }}</li>
+          {% endfor %}
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 <!-- Research Support Section -->
 <table class="section-table">
   <tbody>
@@ -132,22 +148,6 @@ hide_topic: true
             <span class="support-caption">Lambda</span>
           </a>
         </div>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<!-- Invited Talks Section -->
-<table class="section-table">
-  <tbody>
-    <tr>
-      <td class="section-cell">
-        <h2 id="talks">Invited Talks</h2>
-        <ul class="list-compact">
-          {% for talk in site.data.talks %}
-          <li>{{ talk.text }}, {{ talk.year }}</li>
-          {% endfor %}
-        </ul>
       </td>
     </tr>
   </tbody>
